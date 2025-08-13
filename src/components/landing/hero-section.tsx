@@ -22,9 +22,9 @@ export default function HeroSection() {
             </a>
           </div>
           <div className="flex items-center gap-4 pt-4">
-            <Card className="p-3 bg-secondary border-none shadow-sm">
+            <Card className="p-3 bg-white/10 backdrop-blur-lg border-white/20 shadow-lg">
               <CardContent className="p-0 flex items-center gap-3">
-                <div className="font-bold">Über 125 optimierte Profile in 2024</div>
+                <div className="font-bold text-foreground">Über 125 optimierte Profile in 2024</div>
               </CardContent>
             </Card>
             <div className="flex items-center gap-1">

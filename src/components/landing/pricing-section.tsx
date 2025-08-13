@@ -48,7 +48,7 @@ export default function PricingSection() {
 
         <div className="grid lg:grid-cols-3 gap-8 items-stretch max-w-5xl mx-auto">
           {packages.map((pkg) => (
-            <Card key={pkg.title} className={`flex flex-col rounded-xl transition-all ${pkg.isFeatured ? 'border-primary shadow-2xl scale-105 bg-secondary' : 'shadow-lg'}`}>
+            <Card key={pkg.title} className={`flex flex-col rounded-xl transition-all bg-white/10 backdrop-blur-lg border-white/20 ${pkg.isFeatured ? 'border-primary shadow-2xl scale-105' : 'shadow-lg'}`}>
               <CardHeader className="p-8">
                 <CardTitle className="font-headline text-2xl text-foreground">{pkg.title}</CardTitle>
                 <div className="pt-4">

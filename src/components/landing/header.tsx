@@ -3,7 +3,7 @@ import { Button } from '@/components/ui/button';
 
 export default function Header() {
   return (
-    <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
+    <header className="sticky top-0 z-50 w-full border-b border-white/20 bg-background/30 backdrop-blur-lg">
       <div className="container flex h-20 items-center justify-between">
         <Logo />
         <a href="#formular">

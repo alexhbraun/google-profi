@@ -101,7 +101,7 @@ export default function AnalysisFormSection() {
         
         <div>
         {!result ? (
-            <Card className="p-6 md:p-8 shadow-lg">
+            <Card className="p-6 md:p-8 shadow-lg bg-white/10 backdrop-blur-lg border border-white/20">
             <CardHeader>
                 <CardTitle className="text-2xl font-headline text-foreground">Fordern Sie jetzt Ihre kostenlose Analyse an</CardTitle>
             </CardHeader>
@@ -147,7 +147,7 @@ export default function AnalysisFormSection() {
             </CardContent>
             </Card>
         ) : (
-            <Card className="bg-secondary p-6 md:p-8 animate-in fade-in-50">
+            <Card className="bg-white/10 backdrop-blur-lg border border-white/20 p-6 md:p-8 animate-in fade-in-50">
                 <CardHeader>
                     <CardTitle className="text-2xl text-foreground font-headline">Ihre Analyse-Ergebnisse</CardTitle>
                 </CardHeader>
