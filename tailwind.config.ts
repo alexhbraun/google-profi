@@ -1,7 +1,5 @@
 import type {Config} from 'tailwindcss';
 
-const { "animation-delay": animationDelay } = require("tailwindcss-animation-delay");
-
 export default {
   darkMode: ['class'],
   content: [
@@ -115,5 +113,5 @@ export default {
       },
     },
   },
-  plugins: [require('tailwindcss-animate'), animationDelay],
+  plugins: [require('tailwindcss-animate'), require("tailwindcss-animation-delay")],
 } satisfies Config;
