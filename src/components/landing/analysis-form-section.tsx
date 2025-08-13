@@ -83,7 +83,7 @@ export default function AnalysisFormSection() {
                     <ShieldCheck className="w-6 h-6"/>
                 </div>
                 <div>
-                    <h3 className="font-semibold text-lg text-foreground">✔ Unverbindlich & kostenlos</h3>
+                    <h3 className="font-semibold text-lg text-foreground">Unverbindlich & kostenlos</h3>
                 </div>
               </div>
               <div className="flex items-start gap-4">
@@ -91,7 +91,7 @@ export default function AnalysisFormSection() {
                     <Clock className="w-6 h-6"/>
                 </div>
                 <div>
-                    <h3 className="font-semibold text-lg text-foreground">✔ Sofortige Ergebnisse</h3>
+                    <h3 className="font-semibold text-lg text-foreground">Sofortige Ergebnisse</h3>
                 </div>
               </div>
               <div className="flex items-start gap-4">
@@ -99,7 +99,7 @@ export default function AnalysisFormSection() {
                     <Mail className="w-6 h-6"/>
                 </div>
                 <div>
-                    <h3 className="font-semibold text-lg text-foreground">✔ Datenschutzkonform</h3>
+                    <h3 className="font-semibold text-lg text-foreground">Datenschutzkonform</h3>
                 </div>
               </div>
           </div>
@@ -107,7 +107,7 @@ export default function AnalysisFormSection() {
         
         <div>
         {!result ? (
-            <Card className="p-6 md:p-8 shadow-lg bg-card">
+            <Card className="p-6 md:p-8 bg-card/60 backdrop-blur-lg border border-white/20 shadow-lg animate-fade-in-up">
             <CardHeader>
                 <CardTitle className="text-2xl font-headline text-foreground">Fordern Sie jetzt Ihre kostenlose Analyse an</CardTitle>
             </CardHeader>
@@ -163,7 +163,7 @@ export default function AnalysisFormSection() {
             </CardContent>
             </Card>
         ) : (
-            <Card className="bg-card p-6 md:p-8 animate-in fade-in-50">
+            <Card className="bg-card/60 backdrop-blur-lg border border-white/20 p-6 md:p-8 animate-in fade-in-50">
                 <CardHeader>
                     <CardTitle className="text-2xl text-foreground font-headline">Ihre Analyse-Ergebnisse</CardTitle>
                 </CardHeader>
