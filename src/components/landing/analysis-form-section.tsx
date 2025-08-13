@@ -54,8 +54,8 @@ export default function AnalysisFormSection() {
     if (response.success && response.data) {
       setResult(response.data)
       toast({
-        title: "Analyse erfolgreich!",
-        description: "Ihre KI-basierte Analyse ist hier.",
+        title: "Danke!",
+        description: "Sie erhalten Ihre Analyse innerhalb von 24 Stunden.",
         variant: "default",
       })
     } else {
@@ -70,7 +70,7 @@ export default function AnalysisFormSection() {
   }
   
   return (
-    <section id="formular" className="py-20 md:py-28">
+    <section id="formular" className="py-16 md:py-28">
       <div className="container grid lg:grid-cols-2 gap-16 items-center">
         <div className="space-y-6">
           <h2 className="text-2xl md:text-3xl font-bold font-headline text-foreground">Jeder Tag ohne optimiertes Google-Profil kostet Sie Kunden.</h2>
@@ -84,6 +84,7 @@ export default function AnalysisFormSection() {
                 </div>
                 <div>
                     <h3 className="font-semibold text-lg text-foreground">Unverbindlich & kostenlos</h3>
+                    <p className="text-muted-foreground">Keine versteckten Kosten, keine Verpflichtungen.</p>
                 </div>
               </div>
               <div className="flex items-start gap-4">
@@ -91,7 +92,8 @@ export default function AnalysisFormSection() {
                     <Clock className="w-6 h-6"/>
                 </div>
                 <div>
-                    <h3 className="font-semibold text-lg text-foreground">Sofortige Ergebnisse</h3>
+                    <h3 className="font-semibold text-lg text-foreground">Analyse in &lt; 24h</h3>
+                    <p className="text-muted-foreground">Sie erhalten Ihr Ergebnis schnell und unkompliziert.</p>
                 </div>
               </div>
               <div className="flex items-start gap-4">
@@ -99,7 +101,8 @@ export default function AnalysisFormSection() {
                     <Mail className="w-6 h-6"/>
                 </div>
                 <div>
-                    <h3 className="font-semibold text-lg text-foreground">Datenschutzkonform</h3>
+                    <h3 className="font-semibold text-lg text-foreground">100% Datenschutz</h3>
+                    <p className="text-muted-foreground">Ihre Daten sind bei uns sicher und werden vertraulich behandelt.</p>
                 </div>
               </div>
           </div>
@@ -107,7 +110,7 @@ export default function AnalysisFormSection() {
         
         <div>
         {!result ? (
-            <Card className="p-6 md:p-8 bg-card/60 backdrop-blur-lg border border-white/20 shadow-lg animate-fade-in-up">
+            <Card className="p-4 md:p-8 bg-card/60 backdrop-blur-lg border-white/20 shadow-lg animate-fade-in-up rounded-xl">
             <CardHeader>
                 <CardTitle className="text-xl font-headline text-foreground">Fordern Sie jetzt Ihre kostenlose Analyse an</CardTitle>
             </CardHeader>
@@ -132,7 +135,7 @@ export default function AnalysisFormSection() {
                     </div>
                     <FormField control={form.control} name="phone" render={({ field }) => (
                         <FormItem>
-                        <FormLabel>Telefonnummer</FormLabel>
+                        <FormLabel>Telefonnummer (Optional)</FormLabel>
                         <FormControl><Input placeholder="+49 123 456789" {...field} /></FormControl>
                         <FormMessage />
                         </FormItem>
@@ -158,12 +161,12 @@ export default function AnalysisFormSection() {
                 </form>
                 </Form>
                 <p className="text-xs text-muted-foreground mt-4 text-center">
-                    Wir melden uns innerhalb von 24 Stunden. Alternativ erreichbar unter: +49 123 456789.
+                    100 % DSGVO‑konform. Wir verwenden Ihre Daten ausschließlich zur Analyse.
                 </p>
             </CardContent>
             </Card>
         ) : (
-            <Card className="bg-card/60 backdrop-blur-lg border border-white/20 p-6 md:p-8 animate-in fade-in-50">
+            <Card className="bg-card/60 backdrop-blur-lg border border-white/20 p-6 md:p-8 animate-in fade-in-50 rounded-xl">
                 <CardHeader>
                     <CardTitle className="text-xl text-foreground font-headline">Ihre Analyse-Ergebnisse</CardTitle>
                 </CardHeader>

@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
-import { Check } from "lucide-react";
+import { Check, Star } from "lucide-react";
 
 const packages = [
   {
@@ -37,7 +37,7 @@ const packages = [
 
 export default function PricingSection() {
   return (
-    <section id="preise" className="py-20 md:py-28">
+    <section id="preise" className="py-20 md:py-28 bg-secondary">
       <div className="container">
         <div className="text-center space-y-4 mb-14">
           <h2 className="text-2xl md:text-3xl font-bold font-headline text-foreground">Ein fairer Preis für messbare Ergebnisse.</h2>
@@ -48,14 +48,20 @@ export default function PricingSection() {
 
         <div className="grid lg:grid-cols-3 gap-8 items-stretch max-w-5xl mx-auto">
           {packages.map((pkg) => (
-            <Card key={pkg.title} className={`flex flex-col rounded-xl transition-all bg-card ${pkg.isFeatured ? 'border-primary shadow-2xl scale-105' : 'shadow-lg'}`}>
+            <Card key={pkg.title} className={`relative flex flex-col rounded-xl transition-all bg-card ${pkg.isFeatured ? 'border-primary shadow-2xl scale-105' : 'shadow-lg'}`}>
+              {pkg.isFeatured && (
+                <div className="absolute -top-4 right-4 bg-primary text-primary-foreground px-3 py-1 text-sm font-semibold rounded-full flex items-center gap-1">
+                  <Star className="w-4 h-4" />
+                  Meistgewählt
+                </div>
+              )}
               <CardHeader className="p-8">
                 <CardTitle className="font-headline text-xl text-foreground">{pkg.title}</CardTitle>
                 <div className="pt-4">
                   <span className="text-3xl font-bold text-foreground">{pkg.price}</span>
                   <span className="text-muted-foreground">{pkg.priceDetail}</span>
                 </div>
-                <CardDescription className="pt-2 !text-base">{pkg.description}</CardDescription>
+                <CardDescription className="pt-2 !text-base h-20">{pkg.description}</CardDescription>
               </CardHeader>
               <CardContent className="flex-grow p-8 pt-0">
                 <ul className="space-y-4">
@@ -67,10 +73,11 @@ export default function PricingSection() {
                   ))}
                 </ul>
               </CardContent>
-              <CardFooter className="p-8">
+              <CardFooter className="flex-col items-start p-8 pt-0">
                 <a href="#formular" className="w-full">
                   <Button className="w-full font-semibold" variant={pkg.variant} size="lg">{pkg.cta}</Button>
                 </a>
+                <p className="text-xs text-muted-foreground mt-3 text-center w-full">Kein Risiko – transparent & kündbar.</p>
               </CardFooter>
             </Card>
           ))}

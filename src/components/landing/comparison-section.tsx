@@ -1,13 +1,13 @@
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
-import { CheckCircle2, XCircle, AlertTriangle } from "lucide-react";
+import { CheckCircle2, XCircle, AlertTriangle, Clock, Target, Tag, Handshake } from "lucide-react";
 
 const comparisonData = [
-  { feature: "Umsetzung in 3–5 Tagen", profi: true, diy: false, agencies: 'warn' },
-  { feature: "Spezialisierung auf Google Unternehmensprofil", profi: true, diy: false, agencies: false },
-  { feature: "Klare, feste Preise", profi: true, diy: true, agencies: false },
-  { feature: "Laufende Betreuung möglich", profi: true, diy: false, agencies: 'warn' },
+  { feature: "Umsetzung in 3–5 Tagen", profi: true, diy: false, agencies: 'warn', icon: Clock },
+  { feature: "Spezialisierung auf Google Unternehmensprofil", profi: true, diy: false, agencies: false, icon: Target },
+  { feature: "Klare, feste Preise", profi: true, diy: true, agencies: false, icon: Tag },
+  { feature: "Laufende Betreuung möglich", profi: true, diy: false, agencies: 'warn', icon: Handshake },
 ];
 
 const StatusIcon = ({ status }: { status: boolean | 'warn' }) => {
@@ -28,7 +28,7 @@ export default function ComparisonSection() {
           </p>
         </div>
 
-        <Card>
+        <Card className="rounded-xl">
             <Table>
                 <TableHeader>
                     <TableRow>
@@ -41,7 +41,10 @@ export default function ComparisonSection() {
                 <TableBody>
                     {comparisonData.map((item) => (
                         <TableRow key={item.feature}>
-                            <TableCell className="font-medium text-sm text-foreground">{item.feature}</TableCell>
+                            <TableCell className="font-medium text-sm text-foreground flex items-center gap-3">
+                                <item.icon className="w-5 h-5 text-primary flex-shrink-0" />
+                                <span>{item.feature}</span>
+                            </TableCell>
                             <TableCell className="text-center"><StatusIcon status={item.profi} /></TableCell>
                             <TableCell className="text-center"><StatusIcon status={item.diy} /></TableCell>
                             <TableCell className="text-center"><StatusIcon status={item.agencies} /></TableCell>
@@ -51,6 +54,8 @@ export default function ComparisonSection() {
             </Table>
         </Card>
         
+        <p className="text-center text-sm text-muted-foreground mt-4">Kosten/Nutzen transparent – keine Laufzeitbindung.</p>
+
         <div className="text-center mt-12">
             <a href="#preise">
                 <Button size="lg">Jetzt den besseren Weg wählen</Button>

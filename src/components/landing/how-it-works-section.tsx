@@ -35,13 +35,13 @@ export default function HowItWorksSection() {
         </div>
 
         <div className="relative grid md:grid-cols-3 gap-8">
-            <div className="absolute top-1/2 left-0 w-full h-0.5 bg-border -translate-y-1/2 hidden md:block"></div>
+            <div className="absolute top-12 left-0 w-full h-0.5 bg-border hidden md:block"></div>
             {steps.map((step, index) => (
                 <div key={index} className="relative z-10">
-                    <Card className="text-center h-full">
+                    <Card className="text-center h-full rounded-xl shadow-lg hover:shadow-xl transition-shadow">
                         <CardHeader className="items-center">
-                            <div className="flex items-center justify-center w-16 h-16 rounded-full text-primary-foreground mb-4 border-4 border-background step-icon-circle">
-                                <span className="text-2xl font-bold">{index + 1}</span>
+                            <div className="flex items-center justify-center w-20 h-20 rounded-full text-primary-foreground mb-4 border-4 border-background step-icon-circle">
+                                <span className="text-3xl font-bold">{index + 1}</span>
                             </div>
                             <CardTitle className="text-xl font-semibold text-foreground">{step.title}</CardTitle>
                         </CardHeader>

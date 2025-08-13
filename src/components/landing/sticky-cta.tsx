@@ -11,7 +11,7 @@ export default function StickyCTA() {
     }
 
     return (
-        <div className="fixed bottom-0 left-0 right-0 bg-background/80 backdrop-blur-sm p-4 border-t z-50 md:hidden">
+        <div className="fixed bottom-0 left-0 right-0 bg-background/80 backdrop-blur-sm p-4 border-t z-50 md:hidden animate-fade-in-up">
             <a href="#formular">
                 <Button size="lg" className="w-full">
                     Kostenlose Analyse anfordern

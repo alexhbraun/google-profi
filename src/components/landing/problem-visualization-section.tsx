@@ -29,13 +29,15 @@ export default function ProblemVisualizationSection() {
 
         <div className="grid md:grid-cols-2 gap-8 items-stretch">
             {/* Unoptimized Profile */}
-            <div className="border rounded-lg p-6 shadow-md bg-card h-full">
-                <h3 className="text-xl font-semibold mb-4 text-destructive">Unoptimiertes Profil</h3>
-                <Image src="https://ik.imagekit.io/rgqefde41/Before.webp?updatedAt=1755111684784" alt="Unoptimiertes Profil" width={600} height={400} className="rounded-md mb-6 opacity-70" data-ai-hint="old interface" />
-                <ul className="space-y-3">
+            <div className="border rounded-xl p-6 shadow-md bg-card h-full transition-shadow hover:shadow-lg">
+                <h3 className="text-xl font-semibold mb-4 text-destructive/80">Unoptimiertes Profil</h3>
+                <div className="p-2 bg-white rounded-lg">
+                    <Image src="https://ik.imagekit.io/rgqefde41/Before.webp?updatedAt=1755111684784" alt="Unoptimiertes Profil" width={600} height={400} className="rounded-md mb-6 opacity-80 saturate-[.8]" data-ai-hint="old interface" />
+                </div>
+                <ul className="space-y-3 mt-6">
                     {commonMistakes.map((item, index) => (
                         <li key={index} className="flex items-start gap-3">
-                            <XCircle className="w-5 h-5 mt-1 text-destructive flex-shrink-0" />
+                            <XCircle className="w-5 h-5 mt-1 text-destructive/80 flex-shrink-0" />
                             <span><span className="font-semibold">{item.text}</span> → <span className="text-muted-foreground">{item.optimized}</span></span>
                         </li>
                     ))}
@@ -43,10 +45,12 @@ export default function ProblemVisualizationSection() {
             </div>
 
             {/* Optimized Profile */}
-            <div className="border rounded-lg p-6 shadow-lg bg-card border-primary h-full">
+            <div className="border rounded-xl p-6 shadow-lg bg-card border-primary/50 h-full transition-shadow hover:shadow-xl">
                 <h3 className="text-xl font-semibold mb-4 text-primary">Optimiertes Profil</h3>
-                <Image src="https://ik.imagekit.io/rgqefde41/after%20(1).webp?updatedAt=1755113458436" alt="Optimiertes Profil" width={600} height={400} className="rounded-md mb-6" data-ai-hint="new interface" />
-                <ul className="space-y-3">
+                <div className="p-2 bg-white rounded-lg">
+                    <Image src="https://ik.imagekit.io/rgqefde41/after%20(1).webp?updatedAt=1755113458436" alt="Optimiertes Profil" width={600} height={400} className="rounded-md mb-6" data-ai-hint="new interface" />
+                </div>
+                <ul className="space-y-3 mt-6">
                     {optimizedFeatures.map((item, index) => (
                         <li key={index} className="flex items-start gap-3">
                             <CheckCircle className="w-5 h-5 mt-1 text-primary flex-shrink-0" />

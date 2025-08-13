@@ -1,5 +1,7 @@
 import type {Config} from 'tailwindcss';
 
+const { "animation-delay": animationDelay } = require("tailwindcss-animation-delay");
+
 export default {
   darkMode: ['class'],
   content: [
@@ -76,6 +78,7 @@ export default {
         lg: 'var(--radius)',
         md: 'calc(var(--radius) - 2px)',
         sm: 'calc(var(--radius) - 4px)',
+        xl: "calc(var(--radius) + 4px)",
       },
       keyframes: {
         'accordion-down': {
@@ -97,7 +100,7 @@ export default {
         'fade-in-up': {
           '0%': {
             opacity: '0',
-            transform: 'translateY(10px)'
+            transform: 'translateY(24px)'
           },
           '100%': {
             opacity: '1',
@@ -108,9 +111,9 @@ export default {
       animation: {
         'accordion-down': 'accordion-down 0.2s ease-out',
         'accordion-up': 'accordion-up 0.2s ease-out',
-        'fade-in-up': 'fade-in-up 0.5s ease-out forwards',
+        'fade-in-up': 'fade-in-up 0.6s ease-out forwards',
       },
     },
   },
-  plugins: [require('tailwindcss-animate')],
+  plugins: [require('tailwindcss-animate'), animationDelay],
 } satisfies Config;

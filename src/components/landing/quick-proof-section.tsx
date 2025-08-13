@@ -8,21 +8,21 @@ const caseStudies = [
     title: "Bäckerei Müller, Hamburg",
     metric: "Von 8 auf 33 Anrufe / Monat",
     icon: Phone,
-    imageSrc: "https://placehold.co/400x300.png",
+    imageSrc: "https://placehold.co/600x400.png",
     aiHint: "bakery interior"
   },
   {
     title: "Kfz-Werkstatt Schneider, Köln",
     metric: "+212 % mehr Profilaufrufe",
     icon: Search,
-    imageSrc: "https://placehold.co/400x300.png",
+    imageSrc: "https://placehold.co/600x400.png",
     aiHint: "car workshop"
   },
   {
     title: "Zahnarztpraxis Weber, München",
     metric: "Platz 3 → Platz 1",
     icon: ArrowUpRight,
-    imageSrc: "https://placehold.co/400x300.png",
+    imageSrc: "https://placehold.co/600x400.png",
     aiHint: "dental clinic"
   },
 ];
@@ -40,20 +40,23 @@ export default function QuickProofSection() {
 
         <div className="grid md:grid-cols-3 gap-8 mt-12">
           {caseStudies.map((study, index) => (
-            <Card key={index} className="overflow-hidden transform transition-transform duration-300 hover:scale-105 hover:shadow-xl">
-              <CardHeader className="p-0">
+            <Card key={index} className="overflow-hidden group transform transition-transform duration-300 hover:-translate-y-2 hover:shadow-2xl rounded-xl">
+              <CardHeader className="p-0 relative">
                 <Image 
                     src={study.imageSrc} 
                     alt={study.title} 
-                    width={400} 
-                    height={300} 
-                    className="w-full h-48 object-cover" 
+                    width={600} 
+                    height={400} 
+                    className="w-full h-56 object-cover" 
                     data-ai-hint={study.aiHint}
                 />
+                 <div className="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors flex items-center justify-center">
+                  <div className="text-white bg-black/50 px-4 py-2 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity">Ergebnis ansehen</div>
+                </div>
               </CardHeader>
-              <CardContent className="p-6">
-                <div className="flex items-center gap-3 mb-4">
-                    <study.icon className="w-8 h-8 text-foreground" />
+              <CardContent className="p-6 bg-card">
+                <div className="flex items-center gap-3 mb-2">
+                    <study.icon className="w-7 h-7 text-primary" />
                     <CardTitle className="text-xl font-bold text-foreground">{study.metric}</CardTitle>
                 </div>
                 <p className="text-muted-foreground">{study.title}</p>

@@ -1,11 +1,13 @@
 import { Logo } from "@/components/logo";
 import { Mail, Phone, MessageSquare } from "lucide-react";
+import { Button } from "../ui/button";
+import { Input } from "../ui/input";
 
 export default function Footer() {
   return (
     <footer className="bg-secondary text-foreground">
       <div className="container py-12">
-        <div className="grid gap-8 md:grid-cols-3">
+        <div className="grid gap-12 md:grid-cols-4">
           <div className="space-y-4">
             <Logo />
             <p className="text-muted-foreground">Mehr Kunden. Weniger Werbungskosten.</p>
@@ -13,9 +15,9 @@ export default function Footer() {
           <div className="space-y-4">
             <h4 className="font-semibold text-lg text-foreground">Kontakt</h4>
             <ul className="space-y-2 text-muted-foreground">
-              <li className="flex items-center gap-2"><Phone className="w-4 h-4 text-foreground" /> <span>+49 123 456789</span></li>
-              <li className="flex items-center gap-2"><Mail className="w-4 h-4 text-foreground" /> <span>info@google-profi.de</span></li>
-              <li className="flex items-center gap-2"><MessageSquare className="w-4 h-4 text-foreground" /> <span>WhatsApp</span></li>
+              <li><a href="tel:+49123456789" className="flex items-center gap-2 hover:text-primary"><Phone className="w-4 h-4 text-primary" /> <span>+49 123 456789</span></a></li>
+              <li><a href="mailto:info@google-profi.de" className="flex items-center gap-2 hover:text-primary"><Mail className="w-4 h-4 text-primary" /> <span>info@google-profi.de</span></a></li>
+              <li><a href="https://wa.me/49123456789" className="flex items-center gap-2 hover:text-primary"><MessageSquare className="w-4 h-4 text-primary" /> <span>WhatsApp</span></a></li>
             </ul>
           </div>
           <div className="space-y-4">
@@ -24,6 +26,14 @@ export default function Footer() {
               <li><a href="#" className="text-muted-foreground hover:text-primary transition-colors">Impressum</a></li>
               <li><a href="#" className="text-muted-foreground hover:text-primary transition-colors">Datenschutz</a></li>
             </ul>
+          </div>
+          <div className="space-y-4">
+            <h4 className="font-semibold text-lg text-foreground">Kurzanfrage</h4>
+            <form className="space-y-2">
+                <Input placeholder="Name" />
+                <Input type="email" placeholder="E-Mail" />
+                <Button className="w-full">Analyse anfordern</Button>
+            </form>
           </div>
         </div>
         <div className="mt-8 pt-8 border-t text-center text-sm text-muted-foreground">
