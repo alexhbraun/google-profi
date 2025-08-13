@@ -1,5 +1,6 @@
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Card, CardContent } from "@/components/ui/card";
+import { Star } from "lucide-react";
 
 const testimonials = [
   {
@@ -7,26 +8,29 @@ const testimonials = [
     company: "Friseursalon Hamburg",
     quote: "Wir bekommen jetzt doppelt so viele Anfragen über Google – ohne Anzeigen. Der Service war jeden Cent wert!",
     avatar: "JM",
+    rating: 5,
   },
   {
     name: "Max Weber",
     company: "Zahnarzt München",
     quote: "Unser Umsatz ist nach der Optimierung deutlich gestiegen. Professionell, schnell und sehr effektiv. Absolute Empfehlung!",
     avatar: "MW",
+    rating: 5,
   },
   {
     name: "Sabine Keller",
     company: "Restaurant 'Zum Anker'",
     quote: "Endlich sind wir in der lokalen Suche sichtbar! Die Reservierungen haben sich verdreifacht. Vielen Dank an das Team.",
     avatar: "SK",
+    rating: 5,
   },
 ];
 
 export default function TestimonialsSection() {
   return (
-    <section id="kundenstimmen" className="py-16 md:py-24 bg-secondary">
+    <section id="kundenstimmen" className="py-20 md:py-28 bg-secondary">
       <div className="container">
-        <div className="text-center space-y-4 mb-12">
+        <div className="text-center space-y-4 mb-14">
           <h2 className="text-3xl md:text-4xl font-bold font-headline">Unsere Kunden berichten.</h2>
           <p className="text-muted-foreground md:text-lg max-w-2xl mx-auto">
             Wir sind stolz auf unsere zufriedenen Kunden. Hier sind einige ihrer Geschichten.
@@ -35,9 +39,14 @@ export default function TestimonialsSection() {
 
         <div className="grid md:grid-cols-3 gap-8">
           {testimonials.map((testimonial, index) => (
-            <Card key={index} className="flex flex-col justify-between">
-              <CardContent className="p-6">
-                <blockquote className="text-lg italic border-l-4 border-primary pl-4 mb-6">
+            <Card key={index} className="flex flex-col justify-between p-6 shadow-lg rounded-xl">
+              <CardContent className="p-0">
+                <div className="flex items-center gap-0.5 mb-4">
+                    {Array.from({ length: testimonial.rating }).map((_, i) => (
+                        <Star key={i} className="w-5 h-5 fill-yellow-400 text-yellow-400" />
+                    ))}
+                </div>
+                <blockquote className="text-base font-medium mb-6">
                   "{testimonial.quote}"
                 </blockquote>
                 <div className="flex items-center gap-4">

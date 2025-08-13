@@ -70,29 +70,40 @@ export default function AnalysisFormSection() {
   }
   
   return (
-    <section id="formular" className="py-16 md:py-24">
-      <div className="container grid lg:grid-cols-2 gap-12 items-center">
+    <section id="formular" className="py-20 md:py-28">
+      <div className="container grid lg:grid-cols-2 gap-16 items-center">
         <div className="space-y-6">
           <h2 className="text-3xl md:text-4xl font-bold font-headline">Jeder Tag ohne optimiertes Google-Profil kostet Sie Kunden.</h2>
           <p className="text-muted-foreground md:text-lg">
             Holen Sie sich jetzt Ihre kostenlose, KI-gestützte Analyse. Innerhalb von Sekunden erhalten Sie eine klare Übersicht über den Ist-Zustand Ihres Google-Unternehmensprofils und konkrete Verbesserungsvorschläge.
           </p>
-          <div className="space-y-4">
-              <div className="flex items-center gap-3">
-                <ThumbsUp className="w-6 h-6 text-primary"/>
-                <p><strong>Unverbindlich & Kostenlos:</strong> Kein Risiko, nur Chancen.</p>
+          <div className="space-y-4 pt-4">
+              <div className="flex items-start gap-4">
+                <div className="flex-shrink-0 bg-primary/10 text-primary rounded-full p-2">
+                    <ThumbsUp className="w-6 h-6"/>
+                </div>
+                <div>
+                    <h3 className="font-semibold text-lg">Unverbindlich & Kostenlos</h3>
+                    <p className="text-muted-foreground">Kein Risiko, nur Chancen.</p>
+                </div>
               </div>
-              <div className="flex items-center gap-3">
-                <Lightbulb className="w-6 h-6 text-primary"/>
-                <p><strong>Sofortige Einblicke:</strong> Erfahren Sie, wo Sie stehen und was möglich ist.</p>
+              <div className="flex items-start gap-4">
+                <div className="flex-shrink-0 bg-primary/10 text-primary rounded-full p-2">
+                    <Lightbulb className="w-6 h-6"/>
+                </div>
+                <div>
+                    <h3 className="font-semibold text-lg">Sofortige Einblicke</h3>
+                    <p className="text-muted-foreground">Erfahren Sie, wo Sie stehen und was möglich ist.</p>
+                </div>
               </div>
           </div>
         </div>
         
+        <div>
         {!result ? (
-            <Card className="p-6 md:p-8">
+            <Card className="p-6 md:p-8 shadow-lg">
             <CardHeader>
-                <CardTitle className="text-2xl">Fordern Sie jetzt Ihre kostenlose Analyse an</CardTitle>
+                <CardTitle className="text-2xl font-headline">Fordern Sie jetzt Ihre kostenlose Analyse an</CardTitle>
             </CardHeader>
             <CardContent>
                 <Form {...form}>
@@ -127,7 +138,7 @@ export default function AnalysisFormSection() {
                         <FormMessage />
                         </FormItem>
                     )} />
-                    <Button type="submit" size="lg" className="w-full" disabled={isLoading}>
+                    <Button type="submit" size="lg" className="w-full font-semibold" disabled={isLoading}>
                     {isLoading ? <Loader2 className="mr-2 h-4 w-4 animate-spin" /> : null}
                     Kostenlose Analyse anfordern
                     </Button>
@@ -138,7 +149,7 @@ export default function AnalysisFormSection() {
         ) : (
             <Card className="bg-secondary p-6 md:p-8 animate-in fade-in-50">
                 <CardHeader>
-                    <CardTitle className="text-2xl text-primary">Ihre Analyse-Ergebnisse</CardTitle>
+                    <CardTitle className="text-2xl text-primary font-headline">Ihre Analyse-Ergebnisse</CardTitle>
                 </CardHeader>
                 <CardContent className="space-y-6">
                     <div>
@@ -153,6 +164,7 @@ export default function AnalysisFormSection() {
                 </CardContent>
             </Card>
         )}
+        </div>
       </div>
     </section>
   )

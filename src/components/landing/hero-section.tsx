@@ -5,10 +5,10 @@ import Image from "next/image";
 
 export default function HeroSection() {
   return (
-    <section id="home" className="py-16 md:py-24 lg:py-32">
-      <div className="container grid gap-12 lg:grid-cols-2 lg:gap-24">
+    <section id="home" className="py-20 md:py-28 lg:py-36">
+      <div className="container grid gap-12 lg:grid-cols-2 lg:gap-24 items-center">
         <div className="flex flex-col justify-center space-y-6">
-          <h1 className="text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl lg:text-7xl font-headline text-foreground">
+          <h1 className="text-4xl font-extrabold tracking-tighter sm:text-5xl md:text-6xl lg:text-7xl font-headline text-foreground">
             Mehr Kunden von Google – ohne einen Cent für Werbung
           </h1>
           <p className="max-w-[600px] text-muted-foreground md:text-xl">
@@ -16,13 +16,13 @@ export default function HeroSection() {
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
             <a href="#formular">
-              <Button size="lg" className="w-full sm:w-auto">
+              <Button size="lg" className="w-full sm:w-auto font-semibold">
                 Kostenlose Analyse anfordern
               </Button>
             </a>
           </div>
           <div className="flex items-center gap-4 pt-4">
-            <Card className="p-3 bg-secondary">
+            <Card className="p-3 bg-secondary border-none shadow-sm">
               <CardContent className="p-0 flex items-center gap-3">
                 <div className="font-bold">Über 125 optimierte Profile in 2024</div>
               </CardContent>
@@ -40,11 +40,11 @@ export default function HeroSection() {
                 alt="Vorher/Nachher Vergleich der Google Profil Optimierung"
                 width={600}
                 height={400}
-                className="rounded-xl shadow-2xl blur-sm"
+                className="rounded-xl shadow-2xl"
                 data-ai-hint="interface comparison"
             />
-            <div className="absolute inset-0 flex items-center justify-center">
-                <div className="bg-black/50 text-white p-6 rounded-lg text-center shadow-lg max-w-sm">
+            <div className="absolute inset-0 flex items-center justify-center bg-black/20 rounded-xl">
+                <div className="bg-black/50 text-white p-6 rounded-lg text-center shadow-lg max-w-sm backdrop-blur-sm">
                     <p className="text-3xl font-bold text-primary-foreground">+340% mehr Anrufe</p>
                     <p className="text-lg text-primary-foreground/80">Malerbetrieb Schmidt, Berlin</p>
                 </div>
