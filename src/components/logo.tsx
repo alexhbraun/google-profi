@@ -5,8 +5,8 @@ export const Logo = () => (
       <Image
         src="https://ik.imagekit.io/rgqefde41/Design%20sem%20nome.png?updatedAt=1755102987558"
         alt="Google-Profi Logo"
-        width={40}
-        height={40}
+        width={64}
+        height={64}
         priority
         className="object-contain"
       />
