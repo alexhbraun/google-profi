@@ -31,7 +31,7 @@ export default function ProblemVisualizationSection() {
             {/* Unoptimized Profile */}
             <div className="border rounded-lg p-6 shadow-md bg-card">
                 <h3 className="text-xl font-semibold mb-4 text-destructive">Unoptimiertes Profil</h3>
-                <Image src="https://placehold.co/600x400.png" alt="Unoptimiertes Profil" width={600} height={400} className="rounded-md mb-6 opacity-70" data-ai-hint="old interface" />
+                <Image src="https://ik.imagekit.io/rgqefde41/Before.webp?updatedAt=1755111684784" alt="Unoptimiertes Profil" width={600} height={400} className="rounded-md mb-6 opacity-70" data-ai-hint="old interface" />
                 <ul className="space-y-3">
                     {commonMistakes.map((item, index) => (
                         <li key={index} className="flex items-start gap-3">
