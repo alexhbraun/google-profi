@@ -21,16 +21,18 @@ export default function HeroSection() {
               </Button>
             </a>
           </div>
-          <div className="flex items-center gap-4 pt-4">
-            <Card className="p-3 bg-white/10 backdrop-blur-lg border-white/20 shadow-lg">
-              <CardContent className="p-0 flex items-center gap-3">
-                <div className="font-bold text-foreground">Über 125 optimierte Profile in 2024</div>
+          <div className="flex items-center gap-6 pt-4">
+            <Card className="p-4 bg-background/60 backdrop-blur-lg border border-white/20 shadow-lg">
+              <CardContent className="p-0 flex items-center">
+                <div className="font-semibold text-foreground text-lg">Über 125 optimierte Profile in 2024</div>
               </CardContent>
             </Card>
-            <div className="flex items-center gap-1">
-              <Star className="w-5 h-5 fill-yellow-400 text-yellow-400" />
-              <div className="font-bold">5,0 / 5</div>
-              <span className="text-muted-foreground text-sm">(100% Weiterempfehlung)</span>
+            <div className="flex items-center gap-2">
+              <Star className="w-6 h-6 fill-yellow-400 text-yellow-400" />
+              <div className="flex flex-col items-center leading-tight">
+                <span className="font-bold text-foreground text-lg">5,0 / 5</span>
+              </div>
+               <span className="text-muted-foreground text-sm">(100% Weiterempfehlung)</span>
             </div>
           </div>
         </div>
