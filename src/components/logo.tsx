@@ -3,10 +3,10 @@ import Image from "next/image";
 export const Logo = () => (
     <a href="#home" className="flex items-center gap-2 text-xl font-bold text-foreground transition-colors hover:text-primary">
       <Image
-        src="https://ik.imagekit.io/rgqefde41/Google%20Profi?updatedAt=1755102529396"
+        src="https://ik.imagekit.io/rgqefde41/Design%20sem%20nome.png?updatedAt=1755102987558"
         alt="Google-Profi Logo"
-        width={120}
-        height={28}
+        width={40}
+        height={40}
         priority
         className="object-contain"
       />
