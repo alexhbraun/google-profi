@@ -1,6 +1,9 @@
+"use client";
+
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Card, CardContent } from "@/components/ui/card";
 import { Star, CheckCircle } from "lucide-react";
+import { useAnimateIn } from "@/hooks/use-animate-in";
 
 const testimonials = [
   {
@@ -33,9 +36,10 @@ const testimonials = [
 ];
 
 export default function TestimonialsSection() {
+    const { ref } = useAnimateIn();
   return (
     <section id="kundenstimmen" className="py-20 md:py-28">
-      <div className="container">
+      <div ref={ref} className="container">
         <div className="text-center space-y-4 mb-14">
           <h2 className="text-2xl md:text-3xl font-bold font-headline text-foreground">Was unsere Kunden sagen.</h2>
           <p className="text-muted-foreground md:text-lg max-w-2xl mx-auto">
@@ -49,7 +53,7 @@ export default function TestimonialsSection() {
               <CardContent className="p-0">
                 <div className="flex items-center gap-4 mb-4">
                   <Avatar className="w-16 h-16">
-                    <AvatarImage src={testimonial.image} data-ai-hint={testimonial.aiHint} />
+                    <AvatarImage src={testimonial.image} data-ai-hint={testimonial.aiHint} loading="lazy"/>
                     <AvatarFallback>{testimonial.avatar}</AvatarFallback>
                   </Avatar>
                   <div>

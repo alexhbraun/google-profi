@@ -1,12 +1,15 @@
+"use client";
+
 import { Button } from "@/components/ui/button";
-import { Card, CardContent } from "@/components/ui/card";
-import { Star } from "lucide-react";
 import Image from "next/image";
+import { useAnimateIn } from "@/hooks/use-animate-in";
 
 export default function HeroSection() {
+  const { ref } = useAnimateIn();
+
   return (
     <section id="home" className="py-20 md:py-28 lg:py-36">
-      <div className="container grid gap-12 lg:grid-cols-2 lg:gap-24 items-center">
+      <div ref={ref} className="container grid gap-12 lg:grid-cols-2 lg:gap-24 items-center">
         <div className="flex flex-col justify-center space-y-6">
           <h1 className="text-2xl font-extrabold tracking-tighter sm:text-3xl md:text-4xl lg:text-5xl font-headline text-foreground">
             Mehr Kunden von Google – ohne einen Cent für Werbung
@@ -30,6 +33,7 @@ export default function HeroSection() {
                 height={400}
                 className="rounded-xl shadow-2xl"
                 data-ai-hint="interface comparison"
+                priority
             />
         </div>
       </div>

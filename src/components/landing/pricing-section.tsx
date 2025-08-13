@@ -1,6 +1,9 @@
+"use client";
+
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
 import { Check, Star } from "lucide-react";
+import { useAnimateIn } from "@/hooks/use-animate-in";
 
 const packages = [
   {
@@ -36,9 +39,10 @@ const packages = [
 ];
 
 export default function PricingSection() {
+    const { ref } = useAnimateIn();
   return (
     <section id="preise" className="py-20 md:py-28 bg-secondary">
-      <div className="container">
+      <div ref={ref} className="container">
         <div className="text-center space-y-4 mb-14">
           <h2 className="text-2xl md:text-3xl font-bold font-headline text-foreground">Ein fairer Preis für messbare Ergebnisse.</h2>
           <p className="text-muted-foreground md:text-lg max-w-2xl mx-auto">

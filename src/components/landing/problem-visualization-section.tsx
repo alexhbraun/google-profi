@@ -1,6 +1,9 @@
+"use client";
+
 import { Button } from "@/components/ui/button";
 import { CheckCircle, XCircle } from "lucide-react";
 import Image from 'next/image';
+import { useAnimateIn } from "@/hooks/use-animate-in";
 
 const commonMistakes = [
     { text: "Wenige oder keine Bewertungen", optimized: "wirkt unseriös" },
@@ -17,9 +20,10 @@ const optimizedFeatures = [
 ];
 
 export default function ProblemVisualizationSection() {
+    const { ref } = useAnimateIn();
   return (
     <section id="probleme" className="py-16 md:py-24">
-      <div className="container">
+      <div ref={ref} className="container">
         <div className="text-center space-y-4 mb-12">
           <h2 className="text-2xl md:text-3xl font-bold font-headline text-foreground">Diese Fehler kosten Sie jeden Tag Kunden.</h2>
           <p className="text-muted-foreground md:text-lg max-w-3xl mx-auto">
@@ -32,7 +36,7 @@ export default function ProblemVisualizationSection() {
             <div className="border rounded-xl p-6 shadow-md bg-card h-full transition-shadow hover:shadow-lg">
                 <h3 className="text-xl font-semibold mb-4 text-destructive/80">Unoptimiertes Profil</h3>
                 <div className="p-2 bg-white rounded-lg">
-                    <Image src="https://ik.imagekit.io/rgqefde41/Before.webp?updatedAt=1755111684784" alt="Unoptimiertes Profil" width={600} height={400} className="rounded-md mb-6 opacity-80 saturate-[.8]" data-ai-hint="old interface" />
+                    <Image src="https://ik.imagekit.io/rgqefde41/Before.webp?updatedAt=1755111684784" alt="Unoptimiertes Profil" width={600} height={400} className="rounded-md mb-6 opacity-80 saturate-[.8]" data-ai-hint="old interface" loading="lazy" />
                 </div>
                 <ul className="space-y-3 mt-6">
                     {commonMistakes.map((item, index) => (
@@ -48,7 +52,7 @@ export default function ProblemVisualizationSection() {
             <div className="border rounded-xl p-6 shadow-lg bg-card border-primary/50 h-full transition-shadow hover:shadow-xl">
                 <h3 className="text-xl font-semibold mb-4 text-primary">Optimiertes Profil</h3>
                 <div className="p-2 bg-white rounded-lg">
-                    <Image src="https://ik.imagekit.io/rgqefde41/after%20(1).webp?updatedAt=1755113458436" alt="Optimiertes Profil" width={600} height={400} className="rounded-md mb-6" data-ai-hint="new interface" />
+                    <Image src="https://ik.imagekit.io/rgqefde41/after%20(1).webp?updatedAt=1755113458436" alt="Optimiertes Profil" width={600} height={400} className="rounded-md mb-6" data-ai-hint="new interface" loading="lazy"/>
                 </div>
                 <ul className="space-y-3 mt-6">
                     {optimizedFeatures.map((item, index) => (

@@ -1,7 +1,8 @@
 import type { Metadata } from 'next';
 import { Inter, Poppins } from 'next/font/google';
 import './globals.css';
-import { Toaster } from "@/components/ui/toaster"
+import { Toaster } from "@/components/ui/toaster";
+import { CookieConsentBanner } from '@/components/cookie-consent-banner';
 
 const inter = Inter({
   subsets: ['latin'],
@@ -13,7 +14,7 @@ const poppins = Poppins({
   subsets: ['latin'],
   display: 'swap',
   variable: '--font-poppins',
-  weight: ['100', '200', '300', '400', '500', '600', '700', '800', '900']
+  weight: ['400', '600', '800'],
 });
 
 export const metadata: Metadata = {
@@ -28,9 +29,13 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="de" className={`${inter.variable} ${poppins.variable}`}>
+       <head>
+        <link rel="preconnect" href="https://ik.imagekit.io" />
+       </head>
       <body className="font-body antialiased">
         {children}
         <Toaster />
+        <CookieConsentBanner />
       </body>
     </html>
   );

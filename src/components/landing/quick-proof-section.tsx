@@ -1,7 +1,10 @@
+"use client";
+
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { ArrowUpRight, Phone, Search } from "lucide-react";
 import Image from "next/image";
+import { useAnimateIn } from "@/hooks/use-animate-in";
 
 const caseStudies = [
   {
@@ -28,9 +31,10 @@ const caseStudies = [
 ];
 
 export default function QuickProofSection() {
+    const { ref } = useAnimateIn();
   return (
     <section id="beweise" className="py-16 md:py-24 bg-secondary">
-      <div className="container">
+      <div ref={ref} className="container">
         <div className="text-center space-y-4">
           <h2 className="text-2xl md:text-3xl font-bold font-headline text-foreground">Beweise statt Versprechen.</h2>
           <p className="text-muted-foreground md:text-lg max-w-2xl mx-auto">
@@ -47,6 +51,7 @@ export default function QuickProofSection() {
                     alt={study.title} 
                     width={600} 
                     height={400} 
+                    loading="lazy"
                     className="w-full h-56 object-cover" 
                     data-ai-hint={study.aiHint}
                 />

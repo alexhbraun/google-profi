@@ -1,6 +1,9 @@
+"use client";
+
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Search, Check, TrendingUp } from "lucide-react";
+import { useAnimateIn } from "@/hooks/use-animate-in";
 
 const steps = [
   {
@@ -24,9 +27,10 @@ const steps = [
 ];
 
 export default function HowItWorksSection() {
+    const { ref } = useAnimateIn();
   return (
     <section id="prozess" className="py-16 md:py-24">
-      <div className="container">
+      <div ref={ref} className="container">
         <div className="text-center space-y-4 mb-12">
           <h2 className="text-2xl md:text-3xl font-bold font-headline text-foreground">Ihr Weg zu mehr Kunden – in nur 3 Schritten.</h2>
           <p className="text-muted-foreground md:text-lg max-w-2xl mx-auto">

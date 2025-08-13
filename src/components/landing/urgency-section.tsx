@@ -1,10 +1,14 @@
+"use client";
+
 import { Button } from "@/components/ui/button";
 import { Users, CalendarClock } from "lucide-react";
+import { useAnimateIn } from "@/hooks/use-animate-in";
 
 export default function UrgencySection() {
+    const { ref } = useAnimateIn();
   return (
     <section id="dringlichkeit" className="py-16 md:py-24 bg-secondary">
-      <div className="container">
+      <div ref={ref} className="container">
         <div className="max-w-3xl mx-auto text-center">
             <div className="inline-block bg-primary text-primary-foreground p-4 rounded-full mb-6 shadow-lg">
                 <CalendarClock className="w-10 h-10" />

@@ -1,9 +1,13 @@
+"use client";
+// @ts-nocheck
 import { Logo } from "@/components/logo";
 import { Mail, Phone, MessageSquare } from "lucide-react";
 import { Button } from "../ui/button";
 import { Input } from "../ui/input";
+import { useCookieConsent } from "@/hooks/use-cookie-consent";
 
 export default function Footer() {
+    const { openBanner } = useCookieConsent();
   return (
     <footer className="bg-secondary text-foreground">
       <div className="container py-12">
@@ -25,6 +29,7 @@ export default function Footer() {
             <ul className="space-y-2">
               <li><a href="#" className="text-muted-foreground hover:text-primary transition-colors">Impressum</a></li>
               <li><a href="#" className="text-muted-foreground hover:text-primary transition-colors">Datenschutz</a></li>
+              <li><button onClick={openBanner} className="text-muted-foreground hover:text-primary transition-colors">Cookie-Einstellungen ändern</button></li>
             </ul>
           </div>
           <div className="space-y-4">

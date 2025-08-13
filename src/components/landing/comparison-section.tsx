@@ -1,7 +1,10 @@
+"use client";
+
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { CheckCircle2, XCircle, AlertTriangle, Clock, Target, Tag, Handshake } from "lucide-react";
+import { useAnimateIn } from "@/hooks/use-animate-in";
 
 const comparisonData = [
   { feature: "Umsetzung in 3–5 Tagen", profi: true, diy: false, agencies: 'warn', icon: Clock },
@@ -18,9 +21,10 @@ const StatusIcon = ({ status }: { status: boolean | 'warn' }) => {
 }
 
 export default function ComparisonSection() {
+    const { ref } = useAnimateIn();
   return (
     <section id="vergleich" className="py-16 md:py-24 bg-secondary">
-      <div className="container">
+      <div ref={ref} className="container">
         <div className="text-center space-y-4 mb-12">
           <h2 className="text-2xl md:text-3xl font-bold font-headline text-foreground">Warum wir der bessere Weg sind.</h2>
           <p className="text-muted-foreground md:text-lg max-w-2xl mx-auto">
