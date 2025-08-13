@@ -11,9 +11,9 @@ const comparisonData = [
 ];
 
 const StatusIcon = ({ status }: { status: boolean | 'warn' }) => {
-    if (status === true) return <CheckCircle2 className="w-6 h-6 text-primary" />;
-    if (status === false) return <XCircle className="w-6 h-6 text-destructive" />;
-    if (status === 'warn') return <AlertTriangle className="w-6 h-6 text-yellow-500" />;
+    if (status === true) return <CheckCircle2 className="w-6 h-6 text-primary mx-auto" />;
+    if (status === false) return <XCircle className="w-6 h-6 text-destructive mx-auto" />;
+    if (status === 'warn') return <AlertTriangle className="w-6 h-6 text-yellow-500 mx-auto" />;
     return null;
 }
 
@@ -42,7 +42,7 @@ export default function ComparisonSection() {
                     {comparisonData.map((item) => (
                         <TableRow key={item.feature}>
                             <TableCell className="font-medium text-base">{item.feature}</TableCell>
-                            <TableCell className="flex justify-center"><StatusIcon status={item.profi} /></TableCell>
+                            <TableCell className="text-center"><StatusIcon status={item.profi} /></TableCell>
                             <TableCell className="text-center"><StatusIcon status={item.diy} /></TableCell>
                             <TableCell className="text-center"><StatusIcon status={item.agencies} /></TableCell>
                         </TableRow>
