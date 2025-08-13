@@ -27,9 +27,9 @@ export default function ProblemVisualizationSection() {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-8 items-start">
+        <div className="grid md:grid-cols-2 gap-8 items-stretch">
             {/* Unoptimized Profile */}
-            <div className="border rounded-lg p-6 shadow-md bg-card">
+            <div className="border rounded-lg p-6 shadow-md bg-card h-full">
                 <h3 className="text-xl font-semibold mb-4 text-destructive">Unoptimiertes Profil</h3>
                 <Image src="https://ik.imagekit.io/rgqefde41/Before.webp?updatedAt=1755111684784" alt="Unoptimiertes Profil" width={600} height={400} className="rounded-md mb-6 opacity-70" data-ai-hint="old interface" />
                 <ul className="space-y-3">
@@ -43,7 +43,7 @@ export default function ProblemVisualizationSection() {
             </div>
 
             {/* Optimized Profile */}
-            <div className="border rounded-lg p-6 shadow-lg bg-card border-primary">
+            <div className="border rounded-lg p-6 shadow-lg bg-card border-primary h-full">
                 <h3 className="text-xl font-semibold mb-4 text-primary">Optimiertes Profil</h3>
                 <Image src="https://ik.imagekit.io/rgqefde41/after%20(1).webp?updatedAt=1755113458436" alt="Optimiertes Profil" width={600} height={400} className="rounded-md mb-6" data-ai-hint="new interface" />
                 <ul className="space-y-3">
