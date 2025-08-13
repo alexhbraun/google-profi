@@ -45,7 +45,7 @@ export default function ProblemVisualizationSection() {
             {/* Optimized Profile */}
             <div className="border rounded-lg p-6 shadow-lg bg-card border-primary">
                 <h3 className="text-xl font-semibold mb-4 text-primary">Optimiertes Profil</h3>
-                <Image src="https://placehold.co/600x400.png" alt="Optimiertes Profil" width={600} height={400} className="rounded-md mb-6" data-ai-hint="new interface" />
+                <Image src="https://ik.imagekit.io/rgqefde41/after%20(1).webp?updatedAt=1755113458436" alt="Optimiertes Profil" width={600} height={400} className="rounded-md mb-6" data-ai-hint="new interface" />
                 <ul className="space-y-3">
                     {optimizedFeatures.map((item, index) => (
                         <li key={index} className="flex items-start gap-3">
