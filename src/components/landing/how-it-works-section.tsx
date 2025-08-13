@@ -1,0 +1,54 @@
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Check, Search, TrendingUp } from "lucide-react";
+
+const steps = [
+  {
+    icon: Search,
+    title: "Analyse & Audit",
+    description: "Wir prüfen Ihr Profil gründlich und finden alle Optimierungspotenziale.",
+  },
+  {
+    icon: Check,
+    title: "Optimierung",
+    description: "Texte, Bilder, Kategorien, Bewertungen – alles perfekt auf Ihr Geschäft abgestimmt.",
+  },
+  {
+    icon: TrendingUp,
+    title: "Wachstum",
+    description: "Mehr Sichtbarkeit, mehr Anrufe, messbare Ergebnisse in wenigen Wochen.",
+  },
+];
+
+export default function HowItWorksSection() {
+  return (
+    <section id="prozess" className="py-16 md:py-24">
+      <div className="container">
+        <div className="text-center space-y-4 mb-12">
+          <h2 className="text-3xl md:text-4xl font-bold font-headline">Ihr Weg zu mehr Kunden – in nur 3 Schritten.</h2>
+          <p className="text-muted-foreground md:text-lg max-w-2xl mx-auto">
+            Unser Prozess ist transparent, schnell und auf maximale Ergebnisse ausgelegt.
+          </p>
+        </div>
+
+        <div className="relative grid md:grid-cols-3 gap-8">
+            <div className="absolute top-1/2 left-0 w-full h-0.5 bg-border -translate-y-1/2 hidden md:block"></div>
+            {steps.map((step, index) => (
+                <div key={index} className="relative z-10">
+                    <Card className="text-center h-full">
+                        <CardHeader className="items-center">
+                            <div className="flex items-center justify-center w-16 h-16 rounded-full bg-primary text-primary-foreground mb-4 border-4 border-background">
+                                <span className="text-2xl font-bold">{index + 1}</span>
+                            </div>
+                            <CardTitle className="text-2xl font-semibold">{step.title}</CardTitle>
+                        </CardHeader>
+                        <CardContent>
+                            <p className="text-muted-foreground">{step.description}</p>
+                        </CardContent>
+                    </Card>
+                </div>
+            ))}
+        </div>
+      </div>
+    </section>
+  );
+}

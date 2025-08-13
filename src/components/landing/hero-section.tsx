@@ -1,0 +1,56 @@
+import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
+import { Star } from "lucide-react";
+import Image from "next/image";
+
+export default function HeroSection() {
+  return (
+    <section id="home" className="py-16 md:py-24 lg:py-32">
+      <div className="container grid gap-12 lg:grid-cols-2 lg:gap-24">
+        <div className="flex flex-col justify-center space-y-6">
+          <h1 className="text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl lg:text-7xl font-headline text-foreground">
+            Mehr Kunden von Google – ohne einen Cent für Werbung
+          </h1>
+          <p className="max-w-[600px] text-muted-foreground md:text-xl">
+            In nur 3–5 Tagen optimieren wir Ihr Google-Unternehmensprofil so, dass Sie in der lokalen Suche ganz oben erscheinen und mehr Anrufe, Anfragen und Kunden erhalten.
+          </p>
+          <div className="flex flex-col sm:flex-row gap-4">
+            <a href="#formular">
+              <Button size="lg" className="w-full sm:w-auto">
+                Kostenlose Analyse anfordern
+              </Button>
+            </a>
+          </div>
+          <div className="flex items-center gap-4 pt-4">
+            <Card className="p-3 bg-secondary">
+              <CardContent className="p-0 flex items-center gap-3">
+                <div className="font-bold">Über 125 optimierte Profile in 2024</div>
+              </CardContent>
+            </Card>
+            <div className="flex items-center gap-1">
+              <Star className="w-5 h-5 fill-yellow-400 text-yellow-400" />
+              <div className="font-bold">5,0 / 5</div>
+              <span className="text-muted-foreground text-sm">(100% Weiterempfehlung)</span>
+            </div>
+          </div>
+        </div>
+        <div className="relative flex items-center justify-center">
+            <Image
+                src="https://placehold.co/600x400.png"
+                alt="Vorher/Nachher Vergleich der Google Profil Optimierung"
+                width={600}
+                height={400}
+                className="rounded-xl shadow-2xl blur-sm"
+                data-ai-hint="interface comparison"
+            />
+            <div className="absolute inset-0 flex items-center justify-center">
+                <div className="bg-black/50 text-white p-6 rounded-lg text-center shadow-lg max-w-sm">
+                    <p className="text-3xl font-bold text-primary-foreground">+340% mehr Anrufe</p>
+                    <p className="text-lg text-primary-foreground/80">Malerbetrieb Schmidt, Berlin</p>
+                </div>
+            </div>
+        </div>
+      </div>
+    </section>
+  );
+}
