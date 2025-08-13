@@ -72,4 +72,15 @@
     transform: scale(1.03);
     background-image: linear-gradient(to bottom, #36A047, #278A43);
   }
+
+  .step-icon-circle {
+    @apply bg-gradient-to-b from-[#3DAE4E] to-[#2B9D4C] text-white;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+    transition: all 0.2s ease-in-out;
+  }
+
+  .step-icon-circle:hover {
+    transform: scale(1.03);
+    background-image: linear-gradient(to bottom, #36A047, #278A43);
+  }
 }

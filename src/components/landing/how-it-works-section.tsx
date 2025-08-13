@@ -40,7 +40,7 @@ export default function HowItWorksSection() {
                 <div key={index} className="relative z-10">
                     <Card className="text-center h-full">
                         <CardHeader className="items-center">
-                            <div className="flex items-center justify-center w-16 h-16 rounded-full bg-primary text-primary-foreground mb-4 border-4 border-background">
+                            <div className="flex items-center justify-center w-16 h-16 rounded-full text-primary-foreground mb-4 border-4 border-background step-icon-circle">
                                 <span className="text-2xl font-bold">{index + 1}</span>
                             </div>
                             <CardTitle className="text-xl font-semibold text-foreground">{step.title}</CardTitle>
