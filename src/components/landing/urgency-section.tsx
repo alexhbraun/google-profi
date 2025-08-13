@@ -9,7 +9,7 @@ export default function UrgencySection() {
             <div className="inline-block bg-foreground text-primary-foreground p-4 rounded-full mb-6">
                 <Users className="w-10 h-10" />
             </div>
-          <h2 className="text-3xl md:text-4xl font-bold font-headline text-foreground">Wir nehmen nur 5 neue Kunden pro Monat an.</h2>
+          <h2 className="text-2xl md:text-3xl font-bold font-headline text-foreground">Wir nehmen nur 5 neue Kunden pro Monat an.</h2>
           <p className="text-muted-foreground md:text-lg mt-4">
             So stellen wir sicher, dass jedes Profil mit voller Aufmerksamkeit optimiert wird. Sichern Sie sich jetzt Ihren Platz.
           </p>

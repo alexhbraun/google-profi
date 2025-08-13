@@ -21,7 +21,7 @@ export default function ProblemVisualizationSection() {
     <section id="probleme" className="py-16 md:py-24">
       <div className="container">
         <div className="text-center space-y-4 mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold font-headline text-foreground">Diese Fehler kosten Sie jeden Tag Kunden.</h2>
+          <h2 className="text-2xl md:text-3xl font-bold font-headline text-foreground">Diese Fehler kosten Sie jeden Tag Kunden.</h2>
           <p className="text-muted-foreground md:text-lg max-w-3xl mx-auto">
             Ein unoptimiertes Google-Unternehmensprofil wirkt unscheinbar und wird seltener geklickt. So verlieren Sie planbar Anrufe – direkt an Ihre Konkurrenz.
           </p>
@@ -30,7 +30,7 @@ export default function ProblemVisualizationSection() {
         <div className="grid md:grid-cols-2 gap-8 items-start">
             {/* Unoptimized Profile */}
             <div className="border rounded-lg p-6 shadow-md bg-card">
-                <h3 className="text-2xl font-semibold mb-4 text-destructive">Unoptimiertes Profil</h3>
+                <h3 className="text-xl font-semibold mb-4 text-destructive">Unoptimiertes Profil</h3>
                 <Image src="https://placehold.co/600x400.png" alt="Unoptimiertes Profil" width={600} height={400} className="rounded-md mb-6 opacity-70" data-ai-hint="old interface" />
                 <ul className="space-y-3">
                     {commonMistakes.map((item, index) => (
@@ -44,7 +44,7 @@ export default function ProblemVisualizationSection() {
 
             {/* Optimized Profile */}
             <div className="border rounded-lg p-6 shadow-lg bg-card border-primary">
-                <h3 className="text-2xl font-semibold mb-4 text-primary">Optimiertes Profil</h3>
+                <h3 className="text-xl font-semibold mb-4 text-primary">Optimiertes Profil</h3>
                 <Image src="https://placehold.co/600x400.png" alt="Optimiertes Profil" width={600} height={400} className="rounded-md mb-6" data-ai-hint="new interface" />
                 <ul className="space-y-3">
                     {optimizedFeatures.map((item, index) => (

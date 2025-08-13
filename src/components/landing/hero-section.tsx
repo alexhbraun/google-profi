@@ -8,7 +8,7 @@ export default function HeroSection() {
     <section id="home" className="py-20 md:py-28 lg:py-36">
       <div className="container grid gap-12 lg:grid-cols-2 lg:gap-24 items-center">
         <div className="flex flex-col justify-center space-y-6">
-          <h1 className="text-4xl font-extrabold tracking-tighter sm:text-5xl md:text-6xl lg:text-7xl font-headline text-foreground">
+          <h1 className="text-3xl font-extrabold tracking-tighter sm:text-4xl md:text-5xl lg:text-6xl font-headline text-foreground">
             Mehr Kunden von Google – ohne einen Cent für Werbung
           </h1>
           <p className="max-w-[600px] text-muted-foreground md:text-xl">
@@ -24,13 +24,13 @@ export default function HeroSection() {
           <div className="flex items-center gap-6 pt-4">
             <Card className="p-4 bg-background/60 backdrop-blur-lg border border-white/20 shadow-lg">
               <CardContent className="p-0 flex items-center">
-                <div className="font-semibold text-foreground text-lg">Über 125 optimierte Profile in 2024</div>
+                <div className="font-semibold text-foreground text-base">Über 125 optimierte Profile in 2024</div>
               </CardContent>
             </Card>
             <div className="flex items-center gap-2">
               <Star className="w-6 h-6 fill-yellow-400 text-yellow-400" />
               <div className="flex flex-col items-center leading-tight">
-                <span className="font-bold text-foreground text-lg">5,0 / 5</span>
+                <span className="font-bold text-foreground text-base">5,0 / 5</span>
               </div>
                <span className="text-muted-foreground text-sm">(100% Weiterempfehlung)</span>
             </div>
@@ -47,7 +47,7 @@ export default function HeroSection() {
             />
             <div className="absolute inset-0 flex items-center justify-center bg-black/20 rounded-xl">
                 <div className="bg-black/50 text-white p-6 rounded-lg text-center shadow-lg max-w-sm backdrop-blur-sm">
-                    <p className="text-3xl font-bold text-primary-foreground">+340% mehr Anrufe</p>
+                    <p className="text-2xl font-bold text-primary-foreground">+340% mehr Anrufe</p>
                     <p className="text-lg text-primary-foreground/80">Malerbetrieb Schmidt, Berlin</p>
                 </div>
             </div>
