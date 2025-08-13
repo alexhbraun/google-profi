@@ -5,8 +5,8 @@ export const Logo = () => (
       <Image
         src="https://ik.imagekit.io/rgqefde41/ChatGPT%20Image%2013%20de%20ago.%20de%202025,%2010_13_53.png?updatedAt=1755094267891"
         alt="Google-Profi Logo"
-        width={150}
-        height={32}
+        width={120}
+        height={28}
         priority
         className="object-contain"
       />
