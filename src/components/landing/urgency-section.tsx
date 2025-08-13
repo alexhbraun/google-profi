@@ -1,5 +1,4 @@
 import { Button } from "@/components/ui/button";
-import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import { Users } from "lucide-react";
 
 export default function UrgencySection() {
@@ -12,7 +11,7 @@ export default function UrgencySection() {
             </div>
           <h2 className="text-3xl md:text-4xl font-bold font-headline text-foreground">Wir nehmen nur 5 neue Kunden pro Monat an.</h2>
           <p className="text-muted-foreground md:text-lg mt-4">
-            So stellen wir sicher, dass jedes Profil die volle Aufmerksamkeit erhält, die es für maximale Ergebnisse verdient. Qualität vor Quantität – das ist unser Versprechen.
+            So stellen wir sicher, dass jedes Profil mit voller Aufmerksamkeit optimiert wird. Sichern Sie sich jetzt Ihren Platz.
           </p>
           <div className="mt-8">
             <a href="#formular">

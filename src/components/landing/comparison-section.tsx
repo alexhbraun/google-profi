@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Card } from "@/components/ui/card";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { CheckCircle2, XCircle, AlertTriangle } from "lucide-react";
 
@@ -24,7 +24,7 @@ export default function ComparisonSection() {
         <div className="text-center space-y-4 mb-12">
           <h2 className="text-3xl md:text-4xl font-bold font-headline text-foreground">Warum wir der bessere Weg sind.</h2>
           <p className="text-muted-foreground md:text-lg max-w-2xl mx-auto">
-            Sparen Sie Zeit, Nerven und Geld. Wir sind die Spezialisten, die Ihr Google-Profil auf Erfolgskurs bringen.
+            Sparen Sie Zeit, Nerven und Geld. Wir sind die Spezialisten, die Ihr Google-Profil richtig trimmen.
           </p>
         </div>
 
@@ -52,7 +52,7 @@ export default function ComparisonSection() {
         </Card>
         
         <div className="text-center mt-12">
-            <a href="#formular">
+            <a href="#preise">
                 <Button size="lg">Jetzt den besseren Weg wählen</Button>
             </a>
         </div>

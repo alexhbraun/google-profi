@@ -3,17 +3,17 @@ import { CheckCircle, XCircle } from "lucide-react";
 import Image from 'next/image';
 
 const commonMistakes = [
-    { text: "Wenige oder keine Bewertungen", icon: XCircle, optimized: "Wirkt unseriös" },
-    { text: "Falsche Öffnungszeiten", icon: XCircle, optimized: "Verärgert Kunden" },
-    { text: "Keine aktuellen Fotos", icon: XCircle, optimized: "Senkt Vertrauen" },
-    { text: "Keine Top-3 Platzierung", icon: XCircle, optimized: "Kaum Sichtbarkeit" },
+    { text: "Wenige oder keine Bewertungen", optimized: "wirkt unseriös" },
+    { text: "Falsche Öffnungszeiten", optimized: "verärgert Kunden" },
+    { text: "Keine aktuellen Fotos", optimized: "senkt Vertrauen" },
+    { text: "Keine Top-3 Platzierung", optimized: "kaum Sichtbarkeit" },
 ];
 
 const optimizedFeatures = [
-    { text: "Viele positive Bewertungen", icon: CheckCircle, optimized: "Schafft Vertrauen" },
-    { text: "Immer korrekte Daten", icon: CheckCircle, optimized: "Zuverlässiger Service" },
-    { text: "Professionelle Fotos", icon: CheckCircle, optimized: "Erhöht Interesse" },
-    { text: "Top-Platzierung in der Suche", icon: CheckCircle, optimized: "Maximale Sichtbarkeit" },
+    { text: "Viele 5-Sterne-Bewertungen & frische Bilder" },
+    { text: "Korrekte Daten & Kategorien" },
+    { text: "Höhere Position in der lokalen Suche" },
+    { text: "Mehr Anrufe, Anfragen und Kunden" },
 ];
 
 export default function ProblemVisualizationSection() {
@@ -23,7 +23,7 @@ export default function ProblemVisualizationSection() {
         <div className="text-center space-y-4 mb-12">
           <h2 className="text-3xl md:text-4xl font-bold font-headline text-foreground">Diese Fehler kosten Sie jeden Tag Kunden.</h2>
           <p className="text-muted-foreground md:text-lg max-w-3xl mx-auto">
-            Ein unoptimiertes Google-Unternehmensprofil ist wie eine geschlossene Tür für potenzielle Kunden. Sehen Sie den Unterschied.
+            Ein unoptimiertes Google-Unternehmensprofil wirkt unscheinbar und wird seltener geklickt. So verlieren Sie planbar Anrufe – direkt an Ihre Konkurrenz.
           </p>
         </div>
 
@@ -35,7 +35,7 @@ export default function ProblemVisualizationSection() {
                 <ul className="space-y-3">
                     {commonMistakes.map((item, index) => (
                         <li key={index} className="flex items-start gap-3">
-                            <item.icon className="w-5 h-5 mt-1 text-destructive flex-shrink-0" />
+                            <XCircle className="w-5 h-5 mt-1 text-destructive flex-shrink-0" />
                             <span><span className="font-semibold">{item.text}</span> → <span className="text-muted-foreground">{item.optimized}</span></span>
                         </li>
                     ))}
@@ -49,8 +49,8 @@ export default function ProblemVisualizationSection() {
                 <ul className="space-y-3">
                     {optimizedFeatures.map((item, index) => (
                         <li key={index} className="flex items-start gap-3">
-                            <item.icon className="w-5 h-5 mt-1 text-primary flex-shrink-0" />
-                            <span><span className="font-semibold">{item.text}</span> → <span className="text-muted-foreground">{item.optimized}</span></span>
+                            <CheckCircle className="w-5 h-5 mt-1 text-primary flex-shrink-0" />
+                            <span className="font-semibold">{item.text}</span>
                         </li>
                     ))}
                 </ul>

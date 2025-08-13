@@ -9,6 +9,7 @@ import PricingSection from '@/components/landing/pricing-section';
 import UrgencySection from '@/components/landing/urgency-section';
 import AnalysisFormSection from '@/components/landing/analysis-form-section';
 import Footer from '@/components/landing/footer';
+import StickyCTA from '@/components/landing/sticky-cta';
 
 export default function Home() {
   return (
@@ -26,6 +27,7 @@ export default function Home() {
         <AnalysisFormSection />
       </main>
       <Footer />
+      <StickyCTA />
     </div>
   );
 }

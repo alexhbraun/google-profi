@@ -4,7 +4,7 @@ import { useState } from "react"
 import { zodResolver } from "@hookform/resolvers/zod"
 import { useForm } from "react-hook-form"
 import { z } from "zod"
-import { Loader2, ThumbsUp, Lightbulb } from "lucide-react"
+import { Loader2, ShieldCheck, Clock, Mail } from "lucide-react"
 
 import { Button } from "@/components/ui/button"
 import {
@@ -75,25 +75,31 @@ export default function AnalysisFormSection() {
         <div className="space-y-6">
           <h2 className="text-3xl md:text-4xl font-bold font-headline text-foreground">Jeder Tag ohne optimiertes Google-Profil kostet Sie Kunden.</h2>
           <p className="text-muted-foreground md:text-lg">
-            Holen Sie sich jetzt Ihre kostenlose, KI-gestützte Analyse. Innerhalb von Sekunden erhalten Sie eine klare Übersicht über den Ist-Zustand Ihres Google-Unternehmensprofils und konkrete Verbesserungsvorschläge.
+            In nur 24 Stunden erhalten Sie eine klare Übersicht über den Ist-Zustand Ihres Google-Profils und konkrete Verbesserungsvorschläge.
           </p>
           <div className="space-y-4 pt-4">
               <div className="flex items-start gap-4">
-                <div className="flex-shrink-0 bg-foreground/10 text-foreground rounded-full p-2">
-                    <ThumbsUp className="w-6 h-6"/>
+                <div className="flex-shrink-0 text-primary">
+                    <ShieldCheck className="w-6 h-6"/>
                 </div>
                 <div>
-                    <h3 className="font-semibold text-lg text-foreground">Unverbindlich & Kostenlos</h3>
-                    <p className="text-muted-foreground">Kein Risiko, nur Chancen.</p>
+                    <h3 className="font-semibold text-lg text-foreground">✔ Unverbindlich & kostenlos</h3>
                 </div>
               </div>
               <div className="flex items-start gap-4">
-                <div className="flex-shrink-0 bg-foreground/10 text-foreground rounded-full p-2">
-                    <Lightbulb className="w-6 h-6"/>
+                <div className="flex-shrink-0 text-primary">
+                    <Clock className="w-6 h-6"/>
                 </div>
                 <div>
-                    <h3 className="font-semibold text-lg text-foreground">Sofortige Einblicke</h3>
-                    <p className="text-muted-foreground">Erfahren Sie, wo Sie stehen und was möglich ist.</p>
+                    <h3 className="font-semibold text-lg text-foreground">✔ Sofortige Ergebnisse</h3>
+                </div>
+              </div>
+              <div className="flex items-start gap-4">
+                <div className="flex-shrink-0 text-primary">
+                    <Mail className="w-6 h-6"/>
+                </div>
+                <div>
+                    <h3 className="font-semibold text-lg text-foreground">✔ Datenschutzkonform</h3>
                 </div>
               </div>
           </div>
@@ -101,7 +107,7 @@ export default function AnalysisFormSection() {
         
         <div>
         {!result ? (
-            <Card className="p-6 md:p-8 shadow-lg bg-white/10 backdrop-blur-lg border border-white/20">
+            <Card className="p-6 md:p-8 shadow-lg bg-card">
             <CardHeader>
                 <CardTitle className="text-2xl font-headline text-foreground">Fordern Sie jetzt Ihre kostenlose Analyse an</CardTitle>
             </CardHeader>
@@ -124,6 +130,13 @@ export default function AnalysisFormSection() {
                             </FormItem>
                         )} />
                     </div>
+                    <FormField control={form.control} name="phone" render={({ field }) => (
+                        <FormItem>
+                        <FormLabel>Telefonnummer</FormLabel>
+                        <FormControl><Input placeholder="+49 123 456789" {...field} /></FormControl>
+                        <FormMessage />
+                        </FormItem>
+                    )} />
                     <FormField control={form.control} name="email" render={({ field }) => (
                         <FormItem>
                         <FormLabel>E-Mail-Adresse</FormLabel>
@@ -144,10 +157,13 @@ export default function AnalysisFormSection() {
                     </Button>
                 </form>
                 </Form>
+                <p className="text-xs text-muted-foreground mt-4 text-center">
+                    Wir melden uns innerhalb von 24 Stunden. Alternativ erreichbar unter: +49 123 456789.
+                </p>
             </CardContent>
             </Card>
         ) : (
-            <Card className="bg-white/10 backdrop-blur-lg border border-white/20 p-6 md:p-8 animate-in fade-in-50">
+            <Card className="bg-card p-6 md:p-8 animate-in fade-in-50">
                 <CardHeader>
                     <CardTitle className="text-2xl text-foreground font-headline">Ihre Analyse-Ergebnisse</CardTitle>
                 </CardHeader>

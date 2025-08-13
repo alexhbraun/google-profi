@@ -1,21 +1,25 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Check, Search, TrendingUp } from "lucide-react";
+import { Badge } from "@/components/ui/badge";
+import { Search, Check, TrendingUp } from "lucide-react";
 
 const steps = [
   {
     icon: Search,
     title: "Analyse & Audit",
     description: "Wir prüfen Ihr Profil gründlich und finden alle Optimierungspotenziale.",
+    duration: "≈ 1 Tag",
   },
   {
     icon: Check,
     title: "Optimierung",
-    description: "Texte, Bilder, Kategorien, Bewertungen – alles perfekt auf Ihr Geschäft abgestimmt.",
+    description: "Texte, Bilder, Kategorien, Bewertungen – alles perfekt abgestimmt.",
+    duration: "≈ 2–3 Tage",
   },
   {
     icon: TrendingUp,
     title: "Wachstum",
-    description: "Mehr Sichtbarkeit, mehr Anrufe, messbare Ergebnisse in wenigen Wochen.",
+    description: "Mehr Sichtbarkeit, mehr Anrufe, messbare Ergebnisse.",
+    duration: "Sofort messbar",
   },
 ];
 
@@ -26,7 +30,7 @@ export default function HowItWorksSection() {
         <div className="text-center space-y-4 mb-12">
           <h2 className="text-3xl md:text-4xl font-bold font-headline text-foreground">Ihr Weg zu mehr Kunden – in nur 3 Schritten.</h2>
           <p className="text-muted-foreground md:text-lg max-w-2xl mx-auto">
-            Unser Prozess ist transparent, schnell und auf maximale Ergebnisse ausgelegt.
+            Klar, schnell, nachvollziehbar.
           </p>
         </div>
 
@@ -42,7 +46,8 @@ export default function HowItWorksSection() {
                             <CardTitle className="text-2xl font-semibold text-foreground">{step.title}</CardTitle>
                         </CardHeader>
                         <CardContent>
-                            <p className="text-muted-foreground">{step.description}</p>
+                            <p className="text-muted-foreground mb-4">{step.description}</p>
+                            <Badge variant="secondary">{step.duration}</Badge>
                         </CardContent>
                     </Card>
                 </div>

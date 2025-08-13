@@ -5,30 +5,30 @@ import { Check } from "lucide-react";
 const packages = [
   {
     title: "Audit Light",
-    price: "€0",
-    priceDetail: "Kostenlos",
+    price: "€0 / €49",
+    priceDetail: "",
     description: "Eine schnelle 10-Minuten-Videoanalyse Ihres Profils, um die größten Potenziale aufzudecken.",
-    features: ["Videoanalyse", "Erste Handlungsempfehlungen"],
+    features: ["10-Minuten-Videoanalyse", "Konkrete Handlungsempfehlungen", "Ohne Verpflichtung"],
     cta: "Kostenlosen Audit sichern",
     variant: "outline" as "outline",
     isFeatured: false,
   },
   {
     title: "Komplette Optimierung",
-    price: "€300-€500",
+    price: "€300–€500",
     priceDetail: "einmalig",
     description: "Wir überarbeiten Ihr gesamtes Profil für maximale Sichtbarkeit und Performance.",
-    features: ["Alles aus Audit", "Text- & Bildoptimierung", "Kategorien & Attribute", "Bewertungsstrategie"],
+    features: ["Daten, Texte, Kategorien, Bilder", "Bewertungsstrategie inklusive", "Messbare Verbesserungen"],
     cta: "Mein Profil optimieren lassen",
     variant: "default" as "default",
     isFeatured: true,
   },
   {
     title: "Laufende Betreuung",
-    price: "€100-€200",
-    priceDetail: "pro Monat",
+    price: "€100–€200",
+    priceDetail: "/ Monat",
     description: "Wir sorgen dafür, dass Ihr Profil dauerhaft an der Spitze bleibt und weiter wächst.",
-    features: ["Alles aus Optimierung", "Monatliche Posts", "Q&A Management", "Reporting"],
+    features: ["Monatliche Pflege & Updates", "Review-Management", "Berichte & Empfehlungen"],
     cta: "Langfristige Betreuung starten",
     variant: "outline" as "outline",
     isFeatured: false,
@@ -42,18 +42,18 @@ export default function PricingSection() {
         <div className="text-center space-y-4 mb-14">
           <h2 className="text-3xl md:text-4xl font-bold font-headline text-foreground">Ein fairer Preis für messbare Ergebnisse.</h2>
           <p className="text-muted-foreground md:text-lg max-w-2xl mx-auto">
-            Keine versteckten Kosten, keine langen Vertragslaufzeiten. Wählen Sie das Paket, das zu Ihnen passt.
+            Wählen Sie das Paket, das zu Ihrer Situation passt.
           </p>
         </div>
 
         <div className="grid lg:grid-cols-3 gap-8 items-stretch max-w-5xl mx-auto">
           {packages.map((pkg) => (
-            <Card key={pkg.title} className={`flex flex-col rounded-xl transition-all bg-white/10 backdrop-blur-lg border-white/20 ${pkg.isFeatured ? 'border-primary shadow-2xl scale-105' : 'shadow-lg'}`}>
+            <Card key={pkg.title} className={`flex flex-col rounded-xl transition-all bg-card ${pkg.isFeatured ? 'border-primary shadow-2xl scale-105' : 'shadow-lg'}`}>
               <CardHeader className="p-8">
                 <CardTitle className="font-headline text-2xl text-foreground">{pkg.title}</CardTitle>
                 <div className="pt-4">
                   <span className="text-4xl font-bold text-foreground">{pkg.price}</span>
-                  <span className="text-muted-foreground"> / {pkg.priceDetail}</span>
+                  <span className="text-muted-foreground">{pkg.priceDetail}</span>
                 </div>
                 <CardDescription className="pt-2 !text-base">{pkg.description}</CardDescription>
               </CardHeader>
