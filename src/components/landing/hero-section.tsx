@@ -38,7 +38,7 @@ export default function HeroSection() {
         </div>
         <div className="relative flex items-center justify-center">
             <Image
-                src="https://ik.imagekit.io/rgqefde41/Header%20Photo.webp?updatedAt=1755106845499"
+                src="https://ik.imagekit.io/rgqefde41/ChatGPT%20Image%20Aug%2013,%202025,%2007_52_22%20PM.webp?updatedAt=1755107669738"
                 alt="Vorher/Nachher Vergleich der Google Profil Optimierung"
                 width={600}
                 height={400}
