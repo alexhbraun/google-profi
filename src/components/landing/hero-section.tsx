@@ -22,7 +22,7 @@ export default function HeroSection() {
             </a>
           </div>
           <div className="flex items-center gap-6 pt-4">
-            <Card className="p-4 bg-background/60 backdrop-blur-lg border border-white/20 shadow-lg">
+            <Card className="p-4 bg-card/60 backdrop-blur-lg border border-white/20 shadow-lg">
               <CardContent className="p-0 flex items-center">
                 <div className="font-semibold text-foreground text-base">Über 125 optimierte Profile in 2024</div>
               </CardContent>
@@ -38,7 +38,7 @@ export default function HeroSection() {
         </div>
         <div className="relative flex items-center justify-center">
             <Image
-                src="https://placehold.co/600x400.png"
+                src="https://ik.imagekit.io/rgqefde41/Header%20Photo.webp?updatedAt=1755106845499"
                 alt="Vorher/Nachher Vergleich der Google Profil Optimierung"
                 width={600}
                 height={400}
