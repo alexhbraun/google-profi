@@ -40,7 +40,7 @@ export default function PricingSection() {
     <section id="preise" className="py-20 md:py-28">
       <div className="container">
         <div className="text-center space-y-4 mb-14">
-          <h2 className="text-3xl md:text-4xl font-bold font-headline">Ein fairer Preis für messbare Ergebnisse.</h2>
+          <h2 className="text-3xl md:text-4xl font-bold font-headline text-foreground">Ein fairer Preis für messbare Ergebnisse.</h2>
           <p className="text-muted-foreground md:text-lg max-w-2xl mx-auto">
             Keine versteckten Kosten, keine langen Vertragslaufzeiten. Wählen Sie das Paket, das zu Ihnen passt.
           </p>
@@ -50,9 +50,9 @@ export default function PricingSection() {
           {packages.map((pkg) => (
             <Card key={pkg.title} className={`flex flex-col rounded-xl transition-all ${pkg.isFeatured ? 'border-primary shadow-2xl scale-105 bg-secondary' : 'shadow-lg'}`}>
               <CardHeader className="p-8">
-                <CardTitle className="font-headline text-2xl">{pkg.title}</CardTitle>
+                <CardTitle className="font-headline text-2xl text-foreground">{pkg.title}</CardTitle>
                 <div className="pt-4">
-                  <span className="text-4xl font-bold">{pkg.price}</span>
+                  <span className="text-4xl font-bold text-foreground">{pkg.price}</span>
                   <span className="text-muted-foreground"> / {pkg.priceDetail}</span>
                 </div>
                 <CardDescription className="pt-2 !text-base">{pkg.description}</CardDescription>

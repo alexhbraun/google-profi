@@ -32,7 +32,7 @@ export default function QuickProofSection() {
     <section id="beweise" className="py-16 md:py-24 bg-secondary">
       <div className="container">
         <div className="text-center space-y-4">
-          <h2 className="text-3xl md:text-4xl font-bold font-headline">Beweise statt Versprechen.</h2>
+          <h2 className="text-3xl md:text-4xl font-bold font-headline text-foreground">Beweise statt Versprechen.</h2>
           <p className="text-muted-foreground md:text-lg max-w-2xl mx-auto">
             Sehen Sie selbst, welche Ergebnisse unsere Kunden nach der Optimierung ihres Google-Unternehmensprofils erzielt haben.
           </p>
@@ -53,8 +53,8 @@ export default function QuickProofSection() {
               </CardHeader>
               <CardContent className="p-6">
                 <div className="flex items-center gap-3 mb-4">
-                    <study.icon className="w-8 h-8 text-primary" />
-                    <CardTitle className="text-2xl font-bold">{study.metric}</CardTitle>
+                    <study.icon className="w-8 h-8 text-foreground" />
+                    <CardTitle className="text-2xl font-bold text-foreground">{study.metric}</CardTitle>
                 </div>
                 <p className="text-muted-foreground">{study.title}</p>
               </CardContent>

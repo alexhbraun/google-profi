@@ -31,7 +31,7 @@ export default function TestimonialsSection() {
     <section id="kundenstimmen" className="py-20 md:py-28 bg-secondary">
       <div className="container">
         <div className="text-center space-y-4 mb-14">
-          <h2 className="text-3xl md:text-4xl font-bold font-headline">Unsere Kunden berichten.</h2>
+          <h2 className="text-3xl md:text-4xl font-bold font-headline text-foreground">Unsere Kunden berichten.</h2>
           <p className="text-muted-foreground md:text-lg max-w-2xl mx-auto">
             Wir sind stolz auf unsere zufriedenen Kunden. Hier sind einige ihrer Geschichten.
           </p>
@@ -46,7 +46,7 @@ export default function TestimonialsSection() {
                         <Star key={i} className="w-5 h-5 fill-yellow-400 text-yellow-400" />
                     ))}
                 </div>
-                <blockquote className="text-base font-medium mb-6">
+                <blockquote className="text-base font-medium mb-6 text-foreground">
                   "{testimonial.quote}"
                 </blockquote>
                 <div className="flex items-center gap-4">
@@ -54,7 +54,7 @@ export default function TestimonialsSection() {
                     <AvatarFallback>{testimonial.avatar}</AvatarFallback>
                   </Avatar>
                   <div>
-                    <p className="font-semibold">{testimonial.name}</p>
+                    <p className="font-semibold text-foreground">{testimonial.name}</p>
                     <p className="text-sm text-muted-foreground">{testimonial.company}</p>
                   </div>
                 </div>

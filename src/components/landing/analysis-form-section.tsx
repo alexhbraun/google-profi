@@ -73,26 +73,26 @@ export default function AnalysisFormSection() {
     <section id="formular" className="py-20 md:py-28">
       <div className="container grid lg:grid-cols-2 gap-16 items-center">
         <div className="space-y-6">
-          <h2 className="text-3xl md:text-4xl font-bold font-headline">Jeder Tag ohne optimiertes Google-Profil kostet Sie Kunden.</h2>
+          <h2 className="text-3xl md:text-4xl font-bold font-headline text-foreground">Jeder Tag ohne optimiertes Google-Profil kostet Sie Kunden.</h2>
           <p className="text-muted-foreground md:text-lg">
             Holen Sie sich jetzt Ihre kostenlose, KI-gestützte Analyse. Innerhalb von Sekunden erhalten Sie eine klare Übersicht über den Ist-Zustand Ihres Google-Unternehmensprofils und konkrete Verbesserungsvorschläge.
           </p>
           <div className="space-y-4 pt-4">
               <div className="flex items-start gap-4">
-                <div className="flex-shrink-0 bg-primary/10 text-primary rounded-full p-2">
+                <div className="flex-shrink-0 bg-foreground/10 text-foreground rounded-full p-2">
                     <ThumbsUp className="w-6 h-6"/>
                 </div>
                 <div>
-                    <h3 className="font-semibold text-lg">Unverbindlich & Kostenlos</h3>
+                    <h3 className="font-semibold text-lg text-foreground">Unverbindlich & Kostenlos</h3>
                     <p className="text-muted-foreground">Kein Risiko, nur Chancen.</p>
                 </div>
               </div>
               <div className="flex items-start gap-4">
-                <div className="flex-shrink-0 bg-primary/10 text-primary rounded-full p-2">
+                <div className="flex-shrink-0 bg-foreground/10 text-foreground rounded-full p-2">
                     <Lightbulb className="w-6 h-6"/>
                 </div>
                 <div>
-                    <h3 className="font-semibold text-lg">Sofortige Einblicke</h3>
+                    <h3 className="font-semibold text-lg text-foreground">Sofortige Einblicke</h3>
                     <p className="text-muted-foreground">Erfahren Sie, wo Sie stehen und was möglich ist.</p>
                 </div>
               </div>
@@ -103,7 +103,7 @@ export default function AnalysisFormSection() {
         {!result ? (
             <Card className="p-6 md:p-8 shadow-lg">
             <CardHeader>
-                <CardTitle className="text-2xl font-headline">Fordern Sie jetzt Ihre kostenlose Analyse an</CardTitle>
+                <CardTitle className="text-2xl font-headline text-foreground">Fordern Sie jetzt Ihre kostenlose Analyse an</CardTitle>
             </CardHeader>
             <CardContent>
                 <Form {...form}>
@@ -149,15 +149,15 @@ export default function AnalysisFormSection() {
         ) : (
             <Card className="bg-secondary p-6 md:p-8 animate-in fade-in-50">
                 <CardHeader>
-                    <CardTitle className="text-2xl text-primary font-headline">Ihre Analyse-Ergebnisse</CardTitle>
+                    <CardTitle className="text-2xl text-foreground font-headline">Ihre Analyse-Ergebnisse</CardTitle>
                 </CardHeader>
                 <CardContent className="space-y-6">
                     <div>
-                        <h3 className="text-xl font-semibold mb-2">Zusammenfassung</h3>
+                        <h3 className="text-xl font-semibold mb-2 text-foreground">Zusammenfassung</h3>
                         <p className="text-muted-foreground whitespace-pre-wrap">{result.summary}</p>
                     </div>
                     <div>
-                        <h3 className="text-xl font-semibold mb-2">Empfehlungen</h3>
+                        <h3 className="text-xl font-semibold mb-2 text-foreground">Empfehlungen</h3>
                         <p className="text-muted-foreground whitespace-pre-wrap">{result.recommendations}</p>
                     </div>
                     <Button onClick={() => setResult(null)} variant="outline" className="w-full">Neue Analyse anfordern</Button>

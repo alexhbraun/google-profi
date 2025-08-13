@@ -21,7 +21,7 @@ export default function ProblemVisualizationSection() {
     <section id="probleme" className="py-16 md:py-24">
       <div className="container">
         <div className="text-center space-y-4 mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold font-headline">Diese Fehler kosten Sie jeden Tag Kunden.</h2>
+          <h2 className="text-3xl md:text-4xl font-bold font-headline text-foreground">Diese Fehler kosten Sie jeden Tag Kunden.</h2>
           <p className="text-muted-foreground md:text-lg max-w-3xl mx-auto">
             Ein unoptimiertes Google-Unternehmensprofil ist wie eine geschlossene Tür für potenzielle Kunden. Sehen Sie den Unterschied.
           </p>

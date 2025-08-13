@@ -22,7 +22,7 @@ export default function ComparisonSection() {
     <section id="vergleich" className="py-16 md:py-24 bg-secondary">
       <div className="container">
         <div className="text-center space-y-4 mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold font-headline">Warum wir der bessere Weg sind.</h2>
+          <h2 className="text-3xl md:text-4xl font-bold font-headline text-foreground">Warum wir der bessere Weg sind.</h2>
           <p className="text-muted-foreground md:text-lg max-w-2xl mx-auto">
             Sparen Sie Zeit, Nerven und Geld. Wir sind die Spezialisten, die Ihr Google-Profil auf Erfolgskurs bringen.
           </p>
@@ -32,16 +32,16 @@ export default function ComparisonSection() {
             <Table>
                 <TableHeader>
                     <TableRow>
-                        <TableHead className="w-[40%] text-lg">Feature</TableHead>
-                        <TableHead className="text-center text-lg text-primary font-semibold">Google-Profi</TableHead>
-                        <TableHead className="text-center text-lg">Selbst machen</TableHead>
-                        <TableHead className="text-center text-lg">Andere Agenturen</TableHead>
+                        <TableHead className="w-[40%] text-lg text-foreground">Feature</TableHead>
+                        <TableHead className="text-center text-lg text-foreground font-semibold">Google-Profi</TableHead>
+                        <TableHead className="text-center text-lg text-foreground">Selbst machen</TableHead>
+                        <TableHead className="text-center text-lg text-foreground">Andere Agenturen</TableHead>
                     </TableRow>
                 </TableHeader>
                 <TableBody>
                     {comparisonData.map((item) => (
                         <TableRow key={item.feature}>
-                            <TableCell className="font-medium text-base">{item.feature}</TableCell>
+                            <TableCell className="font-medium text-base text-foreground">{item.feature}</TableCell>
                             <TableCell className="text-center"><StatusIcon status={item.profi} /></TableCell>
                             <TableCell className="text-center"><StatusIcon status={item.diy} /></TableCell>
                             <TableCell className="text-center"><StatusIcon status={item.agencies} /></TableCell>
