@@ -7,10 +7,10 @@ import { useAnimateIn } from "@/hooks/use-animate-in";
 
 const testimonials = [
   {
-    name: "Jana Müller",
+    name: "Jana Ahrend",
     company: "Friseursalon Hamburg",
-    quote: "Wir bekommen jetzt doppelt so viele Anfragen über Google – ohne Anzeigen. Der Service war jeden Cent wert!",
-    avatar: "JM",
+    quote: "Wir bekommen jetzt doppelt so viele Anfragen über Google – ohne Anzeigen. Der Service von Google-Profi war jeden Cent wert!",
+    avatar: "JA",
     rating: 5,
     image: "https://ik.imagekit.io/rgqefde41/Jana%20Muller.webp?updatedAt=1755176393396",
     aiHint: "woman portrait"
