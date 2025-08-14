@@ -22,7 +22,7 @@ const caseStudies = [
     aiHint: "car workshop"
   },
   {
-    title: "Zahnarztpraxis Weber, München",
+    title: "Zahnarztpraxis Bauer, Göttingen",
     metric: "Platz 3 → Platz 1",
     icon: ArrowUpRight,
     imageSrc: "https://placehold.co/600x400.png",
