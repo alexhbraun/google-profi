@@ -11,7 +11,7 @@ const caseStudies = [
     title: "Elektroinstallation Grunewald, Kassel",
     metric: "Von 5 auf 25 Service-Anfragen / Monat",
     icon: Lightbulb,
-    imageSrc: "https://placehold.co/600x400.png",
+    imageSrc: "https://ik.imagekit.io/rgqefde41/Elektroinstallation.webp?updatedAt=1755180403363",
     aiHint: "electrician tools"
   },
   {
