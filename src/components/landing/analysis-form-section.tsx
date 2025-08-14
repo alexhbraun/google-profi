@@ -179,7 +179,7 @@ export default function AnalysisFormSection() {
                     <p className="text-muted-foreground">
                         Ihre Anfrage wurde erfolgreich übermittelt. Wir haben mit der Analyse begonnen und werden Ihnen die Ergebnisse in Kürze per E-Mail zusenden.
                     </p>
-                    <Button onClick={() => { setIsSubmitted(false); }} variant="outline" className="w-full">Neue Anfrage senden</Button>
+                    <Button onClick={() => { setIsSubmitted(false); form.reset(); }} variant="outline" className="w-full">Neue Anfrage senden</Button>
                 </CardContent>
             </Card>
         )}
