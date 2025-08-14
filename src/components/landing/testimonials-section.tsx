@@ -53,7 +53,7 @@ export default function TestimonialsSection() {
               <CardContent className="p-0">
                 <div className="flex items-center gap-4 mb-4">
                   <Avatar className="w-16 h-16">
-                    <AvatarImage src={testimonial.image} data-ai-hint={testimonial.aiHint} loading="lazy"/>
+                    <AvatarImage src={testimonial.image} data-ai-hint={testimonial.aiHint} loading="lazy" className="object-cover"/>
                     <AvatarFallback>{testimonial.avatar}</AvatarFallback>
                   </Avatar>
                   <div>
