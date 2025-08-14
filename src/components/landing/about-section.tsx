@@ -23,7 +23,7 @@ export default function AboutSection() {
                 alt="Profilfoto"
                 width={400}
                 height={400}
-                className="rounded-xl shadow-lg w-full h-full object-cover"
+                className="rounded-xl shadow-lg w-full h-full object-cover object-top"
                 data-ai-hint="portrait professional"
             />
         </div>
