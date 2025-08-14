@@ -20,7 +20,7 @@ export default function AboutSection() {
         <div className="relative w-full max-w-[400px] mx-auto aspect-square">
             <Image
                 src="https://ik.imagekit.io/rgqefde41/headshot.webp?updatedAt=1755174852211"
-                alt="Profilfoto"
+                alt="Profilfoto von Alexander Braun"
                 width={400}
                 height={400}
                 className="rounded-xl shadow-lg w-full h-full object-cover object-top"
@@ -36,7 +36,7 @@ export default function AboutSection() {
             </p>
             <div className="space-y-4 text-foreground">
                 <p>
-                    „Ich bin [Ihr Name], Gründer von <strong>Google-Profi</strong>, und helfe lokalen Unternehmen in ganz Deutschland, bei Google sichtbarer zu werden.“
+                    „Ich bin Alexander Braun, Gründer von <strong>Google-Profi</strong>. Mit über 12 Jahren Erfahrung im lokalen Marketing helfe ich Unternehmen in ganz Deutschland, bei Google sichtbarer zu werden.“
                 </p>
                 <p>
                     „Ich setze auf persönliche Beratung und maßgeschneiderte Strategien – keine Massenlösungen von der Stange.“
