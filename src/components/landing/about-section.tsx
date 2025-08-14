@@ -36,13 +36,13 @@ export default function AboutSection() {
             </p>
             <div className="space-y-4 text-foreground">
                 <p>
-                    „Ich bin Alexander Braun, Gründer von <strong>Google-Profi</strong>. Mit über 12 Jahren Erfahrung im lokalen Marketing helfe ich Unternehmen in ganz Deutschland, bei Google sichtbarer zu werden.“
+                    Ich bin Alexander Braun, Gründer von <strong>Google-Profi</strong>. Mit über 12 Jahren Erfahrung im lokalen Marketing helfe ich Unternehmen in ganz Deutschland, bei Google sichtbarer zu werden.
                 </p>
                 <p>
-                    „Ich setze auf persönliche Beratung und maßgeschneiderte Strategien – keine Massenlösungen von der Stange.“
+                    Ich setze auf persönliche Beratung und maßgeschneiderte Strategien – keine Massenlösungen von der Stange.
                 </p>
                 <p>
-                    „Gemeinsam mit meinem Netzwerk aus erfahrenen Designern, Entwicklern und Marketing-Spezialisten sorge ich dafür, dass Ihr Google-Profil nicht nur gefunden wird, sondern überzeugt.“
+                    Gemeinsam mit meinem Netzwerk aus erfahrenen Designern, Entwicklern und Marketing-Spezialisten sorge ich dafür, dass Ihr Google-Profil nicht nur gefunden wird, sondern überzeugt.
                 </p>
             </div>
             <ul className="space-y-3 pt-4">
