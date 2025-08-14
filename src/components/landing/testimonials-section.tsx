@@ -18,7 +18,7 @@ const testimonials = [
   {
     name: "Reinhard Schmidt",
     company: "Zahnarztpraxis",
-    quote: "Unser Umsatz ist nach der Optimierung deutlich gestiegen. Professionell, schnell und sehr effektiv. Absolute Empfehlung!",
+    quote: "Unser Umsatz ist nach der Optimierung deutlich gestiegen. Alex ist professionell, schnell und sehr effektiv. Absolute Empfehlung!",
     avatar: "RS",
     rating: 5,
     image: "https://ik.imagekit.io/rgqefde41/Reinhard%20Schmidt.webp?updatedAt=1755177001209",
