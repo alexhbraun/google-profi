@@ -4,6 +4,7 @@ import QuickProofSection from '@/components/landing/quick-proof-section';
 import ProblemVisualizationSection from '@/components/landing/problem-visualization-section';
 import ComparisonSection from '@/components/landing/comparison-section';
 import HowItWorksSection from '@/components/landing/how-it-works-section';
+import AboutSection from '@/components/landing/about-section';
 import TestimonialsSection from '@/components/landing/testimonials-section';
 import PricingSection from '@/components/landing/pricing-section';
 import UrgencySection from '@/components/landing/urgency-section';
@@ -21,6 +22,7 @@ export default function Home() {
         <ProblemVisualizationSection />
         <ComparisonSection />
         <HowItWorksSection />
+        <AboutSection />
         <TestimonialsSection />
         <PricingSection />
         <UrgencySection />
