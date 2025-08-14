@@ -26,9 +26,9 @@ export default function Home() {
         <AboutSection />
         <TestimonialsSection />
         <PricingSection />
-        <FaqSection />
         <UrgencySection />
         <AnalysisFormSection />
+        <FaqSection />
       </main>
       <Footer />
       <StickyCTA />
