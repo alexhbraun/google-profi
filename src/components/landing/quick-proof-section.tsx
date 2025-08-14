@@ -2,17 +2,17 @@
 
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { ArrowUpRight, Phone, Search } from "lucide-react";
+import { ArrowUpRight, Phone, Search, Lightbulb } from "lucide-react";
 import Image from "next/image";
 import { useAnimateIn } from "@/hooks/use-animate-in";
 
 const caseStudies = [
   {
-    title: "Bäckerei Müller, Hamburg",
-    metric: "Von 8 auf 33 Anrufe / Monat",
-    icon: Phone,
+    title: "Elektroinstallation Grunewald, Kassel",
+    metric: "Von 5 auf 25 Service-Anfragen / Monat",
+    icon: Lightbulb,
     imageSrc: "https://placehold.co/600x400.png",
-    aiHint: "bakery interior"
+    aiHint: "electrician tools"
   },
   {
     title: "Kfz-Werkstatt Schneider, Köln",
