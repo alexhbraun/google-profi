@@ -35,7 +35,7 @@ const faqs = [
 export default function FaqSection() {
     const { ref } = useAnimateIn();
   return (
-    <section id="faq" className="py-20 md:py-28">
+    <section id="faq" className="py-20 md:py-28 bg-secondary">
       <div ref={ref} className="container max-w-3xl">
         <div className="text-center space-y-4 mb-14">
           <h2 className="text-2xl md:text-3xl font-bold font-headline text-foreground">Häufig gestellte Fragen</h2>
