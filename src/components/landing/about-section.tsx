@@ -19,16 +19,13 @@ export default function AboutSection() {
       <div ref={ref} className="container grid md:grid-cols-2 gap-12 md:gap-16 items-center">
         <div className="relative w-full max-w-[400px] mx-auto aspect-square">
             <Image
-                src="https://placehold.co/400x400.png"
+                src="https://ik.imagekit.io/rgqefde41/headshot.webp?updatedAt=1755174852211"
                 alt="Profilfoto"
                 width={400}
                 height={400}
                 className="rounded-xl shadow-lg w-full h-full object-cover"
                 data-ai-hint="portrait professional"
             />
-            <div className="absolute inset-0 flex items-center justify-center bg-black/10 rounded-xl pointer-events-none">
-                <span className="text-white text-lg font-semibold bg-black/40 px-4 py-2 rounded-md">Foto hier einfügen</span>
-            </div>
         </div>
         <div className="space-y-6">
             <h2 className="text-2xl md:text-3xl font-bold font-headline text-foreground">
