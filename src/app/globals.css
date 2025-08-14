@@ -91,7 +91,7 @@
   }
 
   .step-circle {
-    @apply relative w-24 h-24 flex flex-col items-center justify-center rounded-full text-white transition-all duration-300;
+    @apply relative w-16 h-16 flex flex-col items-center justify-center rounded-full text-white transition-all duration-300;
     background-image: linear-gradient(135deg, #3DAE4E, #2B9D4C);
     box-shadow: 0 4px 12px rgba(0,0,0,0.2), inset 0 2px 4px rgba(255,255,255,0.2);
   }
@@ -109,7 +109,7 @@
   }
 
   .step-number {
-    @apply text-4xl font-extrabold;
+    @apply text-3xl font-extrabold;
     text-shadow: 0 1px 3px rgba(0,0,0,0.2);
   }
 }
