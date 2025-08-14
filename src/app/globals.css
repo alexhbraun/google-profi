@@ -90,14 +90,30 @@
     background-image: linear-gradient(to bottom, #36A047, #278A43);
   }
 
-  .step-icon-circle {
-    @apply bg-gradient-to-b from-[#3DAE4E] to-[#2B9D4C] text-white;
-    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
-    transition: all 0.2s ease-in-out;
+  .step-circle {
+    @apply relative w-32 h-32 flex flex-col items-center justify-center rounded-full text-white transition-all duration-300;
+    background-image: linear-gradient(135deg, #3DAE4E, #2B9D4C);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2), inset 0 2px 4px rgba(255,255,255,0.2);
   }
 
-  .step-icon-circle:hover {
-    transform: scale(1.03);
-    background-image: linear-gradient(to bottom, #36A047, #278A43);
+  .step-circle::before {
+    content: '';
+    @apply absolute top-0 left-0 w-full h-full rounded-full opacity-30;
+    background-image: radial-gradient(circle at 25% 25%, white, transparent 60%);
+  }
+
+  .step-circle:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.25), 0 0 20px rgba(61, 174, 78, 0.4), inset 0 2px 4px rgba(255,255,255,0.2);
+    filter: brightness(1.1);
+  }
+  
+  .step-icon {
+    @apply w-8 h-8 mb-1;
+  }
+
+  .step-number {
+    @apply text-5xl font-extrabold;
+    text-shadow: 0 1px 3px rgba(0,0,0,0.2);
   }
 }
