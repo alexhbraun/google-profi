@@ -7,6 +7,7 @@ import HowItWorksSection from '@/components/landing/how-it-works-section';
 import AboutSection from '@/components/landing/about-section';
 import TestimonialsSection from '@/components/landing/testimonials-section';
 import PricingSection from '@/components/landing/pricing-section';
+import FaqSection from '@/components/landing/faq-section';
 import UrgencySection from '@/components/landing/urgency-section';
 import AnalysisFormSection from '@/components/landing/analysis-form-section';
 import Footer from '@/components/landing/footer';
@@ -25,6 +26,7 @@ export default function Home() {
         <AboutSection />
         <TestimonialsSection />
         <PricingSection />
+        <FaqSection />
         <UrgencySection />
         <AnalysisFormSection />
       </main>
