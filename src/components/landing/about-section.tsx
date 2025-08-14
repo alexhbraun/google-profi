@@ -18,7 +18,7 @@ export default function AboutSection() {
     <section id="ueber-uns" className="py-16 md:py-24 bg-secondary">
       <div ref={ref} className="container grid md:grid-cols-2 gap-12 md:gap-16 items-center">
         <div className="relative w-full max-w-[400px] mx-auto aspect-square">
-           <div className="relative w-full h-full rounded-2xl bg-white/30 p-2 shadow-2xl backdrop-blur-lg border border-white/20">
+           <div className="relative w-full h-full rounded-2xl bg-white/30 p-2 shadow-2xl backdrop-blur-lg">
               <Image
                   src="https://ik.imagekit.io/rgqefde41/headshot.webp?updatedAt=1755174852211"
                   alt="Profilfoto von Alexander Braun"
