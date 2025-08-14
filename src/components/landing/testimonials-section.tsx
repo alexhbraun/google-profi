@@ -12,7 +12,7 @@ const testimonials = [
     quote: "Wir bekommen jetzt doppelt so viele Anfragen über Google – ohne Anzeigen. Der Service war jeden Cent wert!",
     avatar: "JM",
     rating: 5,
-    image: "https://ik.imagekit.io/rgqefde41/woman-portrait-1.webp?updatedAt=1755182928828",
+    image: "https://ik.imagekit.io/rgqefde41/Jana%20Muller.webp?updatedAt=1755176393396",
     aiHint: "woman portrait"
   },
   {
