@@ -11,7 +11,7 @@ export default function HeroSection() {
     <section id="home" className="py-20 md:py-28 lg:py-36">
       <div ref={ref} className="container grid gap-12 lg:grid-cols-2 lg:gap-24 items-center">
         <div className="flex flex-col justify-center space-y-6">
-          <h1 className="text-2xl font-extrabold tracking-tighter sm:text-3xl md:text-4xl lg:text-5xl font-headline text-foreground">
+          <h1 className="text-3xl font-extrabold tracking-tighter sm:text-4xl md:text-5xl lg:text-6xl font-headline text-foreground">
             Mehr Kunden von Google – ohne einen Cent für Werbung
           </h1>
           <p className="max-w-[600px] text-muted-foreground md:text-xl">
