@@ -42,7 +42,6 @@ export default function HowItWorksSection() {
             {steps.map((step, index) => (
                 <div key={index} className="relative z-10 flex flex-col items-center">
                     <div className="step-circle mb-6">
-                        <step.icon className="step-icon" />
                         <span className="step-number">{index + 1}</span>
                     </div>
                     <Card className="text-center w-full h-full rounded-xl shadow-lg hover:shadow-xl transition-shadow bg-card">
