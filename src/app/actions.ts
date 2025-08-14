@@ -2,8 +2,8 @@
 
 import { z } from 'zod';
 import { analyzeProfile } from '@/ai/flows/analyze-google-business-profile';
-// import { db } from '@/lib/firebase';
-// import { collection, addDoc, serverTimestamp } from "firebase/firestore"; 
+import { db } from '@/lib/firebase';
+import { collection, addDoc, serverTimestamp } from "firebase/firestore"; 
 
 const formSchema = z.object({
   name: z.string().min(2, { message: "Name ist erforderlich." }),
@@ -18,15 +18,15 @@ export async function handleAnalysisRequest(values: z.infer<typeof formSchema>) 
     const validatedData = formSchema.parse(values);
     
     // Store signup in Firestore
-    // try {
-    //   await addDoc(collection(db, "signups"), {
-    //     ...validatedData,
-    //     createdAt: serverTimestamp(),
-    //   });
-    // } catch (dbError) {
-    //   console.error("Failed to write to Firestore:", dbError);
-    //   // We can still proceed with the analysis even if DB write fails
-    // }
+    try {
+      await addDoc(collection(db, "signups"), {
+        ...validatedData,
+        createdAt: serverTimestamp(),
+      });
+    } catch (dbError) {
+      console.error("Failed to write to Firestore:", dbError);
+      // We can still proceed with the analysis even if DB write fails
+    }
 
     const profileDescription = `
       Führe eine Analyse des Google-Unternehmensprofils für das folgende Unternehmen durch:
