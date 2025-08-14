@@ -2,9 +2,8 @@
 // @ts-nocheck
 import { Logo } from "@/components/logo";
 import { Mail, Phone, MessageSquare } from "lucide-react";
-import { Button } from "../ui/button";
-import { Input } from "../ui/input";
 import { useCookieConsent } from "@/hooks/use-cookie-consent";
+import { QuickInquiryForm } from "./quick-inquiry-form";
 
 export default function Footer() {
     const { openBanner } = useCookieConsent();
@@ -34,11 +33,7 @@ export default function Footer() {
           </div>
           <div className="space-y-4">
             <h4 className="font-semibold text-lg text-foreground">Kurzanfrage</h4>
-            <form className="space-y-2">
-                <Input placeholder="Name" />
-                <Input type="email" placeholder="E-Mail" />
-                <Button className="w-full">Analyse anfordern</Button>
-            </form>
+            <QuickInquiryForm />
           </div>
         </div>
         <div className="mt-8 pt-8 border-t text-center text-sm text-muted-foreground">

@@ -6,7 +6,7 @@ import { collection, addDoc, serverTimestamp } from "firebase/firestore";
 
 const formSchema = z.object({
   name: z.string().min(2, { message: "Name ist erforderlich." }),
-  companyName: z.string().min(2, { message: "Firmenname ist erforderlich." }),
+  companyName: z.string().optional(),
   phone: z.string().optional(),
   email: z.string().email({ message: "Ungültige E-Mail-Adresse." }),
   website: z.string().url({ message: "Ungültige URL." }).optional().or(z.literal('')),
