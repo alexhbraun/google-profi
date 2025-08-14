@@ -1,12 +1,18 @@
 "use client";
 
+import { useState, useEffect } from 'react';
 import { Button } from "@/components/ui/button";
 import { useIsMobile } from "@/hooks/use-mobile";
 
 export default function StickyCTA() {
     const isMobile = useIsMobile();
+    const [isClient, setIsClient] = useState(false);
 
-    if (!isMobile) {
+    useEffect(() => {
+        setIsClient(true);
+    }, []);
+
+    if (!isClient || !isMobile) {
         return null;
     }
 
