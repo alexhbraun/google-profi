@@ -18,7 +18,7 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: 'GooglePro Booster',
+  title: 'Google-Profi',
   description: 'Mehr Kunden von Google – ohne einen Cent für Werbung',
 };
 
