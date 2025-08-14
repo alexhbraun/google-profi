@@ -18,14 +18,16 @@ export default function AboutSection() {
     <section id="ueber-uns" className="py-16 md:py-24 bg-secondary">
       <div ref={ref} className="container grid md:grid-cols-2 gap-12 md:gap-16 items-center">
         <div className="relative w-full max-w-[400px] mx-auto aspect-square">
-            <Image
-                src="https://ik.imagekit.io/rgqefde41/headshot.webp?updatedAt=1755174852211"
-                alt="Profilfoto von Alexander Braun"
-                width={400}
-                height={400}
-                className="rounded-xl shadow-lg w-full h-full object-cover object-top"
-                data-ai-hint="portrait professional"
-            />
+           <div className="relative w-full h-full rounded-2xl bg-white/30 p-2 shadow-2xl backdrop-blur-lg border border-white/20">
+              <Image
+                  src="https://ik.imagekit.io/rgqefde41/headshot.webp?updatedAt=1755174852211"
+                  alt="Profilfoto von Alexander Braun"
+                  width={400}
+                  height={400}
+                  className="rounded-xl w-full h-full object-cover object-top"
+                  data-ai-hint="portrait professional"
+              />
+            </div>
         </div>
         <div className="space-y-6">
             <h2 className="text-2xl md:text-3xl font-bold font-headline text-foreground">
