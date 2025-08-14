@@ -35,6 +35,7 @@ const formSchema = z.object({
 export default function AnalysisFormSection() {
   const [result, setResult] = useState<AnalyzeProfileOutput | null>(null)
   const [isLoading, setIsLoading] = useState(false)
+  const [isSubmitted, setIsSubmitted] = useState(false);
   const { toast } = useToast()
   const { ref } = useAnimateIn();
 
@@ -52,19 +53,25 @@ export default function AnalysisFormSection() {
   async function onSubmit(values: z.infer<typeof formSchema>) {
     setIsLoading(true)
     setResult(null)
+    setIsSubmitted(false);
     
     const response = await handleAnalysisRequest(values)
 
-    if (response.success && response.data) {
-      setResult(response.data)
-      toast({
-        title: "Danke!",
-        description: "Sie erhalten Ihre Analyse innerhalb von 24 Stunden.",
-        variant: "default",
-      })
+    if (response.success) {
+        if (response.data) {
+            setResult(response.data);
+        } else {
+            // AI Analysis was not available, but data was saved.
+            setIsSubmitted(true);
+            toast({
+                title: "Danke!",
+                description: "Ihre Anfrage wurde übermittelt. Sie erhalten Ihre Analyse in Kürze per E-Mail.",
+                variant: "default",
+            });
+        }
     } else {
       toast({
-        title: "Fehler bei der Analyse",
+        title: "Fehler bei der Anfrage",
         description: response.error || "Ein unbekannter Fehler ist aufgetreten.",
         variant: "destructive",
       })
@@ -113,7 +120,7 @@ export default function AnalysisFormSection() {
         </div>
         
         <div>
-        {!result ? (
+        {!result && !isSubmitted ? (
             <Card className="p-4 md:p-8 bg-card/60 backdrop-blur-lg border-white/20 shadow-lg animate-fade-in-up rounded-xl">
             <CardHeader>
                 <CardTitle className="text-xl font-headline text-foreground">Fordern Sie jetzt Ihre kostenlose Analyse an</CardTitle>
@@ -170,20 +177,30 @@ export default function AnalysisFormSection() {
             </CardContent>
             </Card>
         ) : (
-            <Card className="bg-card/60 backdrop-blur-lg border border-white/20 p-6 md:p-8 animate-in fade-in-50 rounded-xl">
+             <Card className="bg-card/60 backdrop-blur-lg border border-white/20 p-6 md:p-8 animate-in fade-in-50 rounded-xl">
                 <CardHeader>
-                    <CardTitle className="text-xl text-foreground font-headline">Ihre Analyse-Ergebnisse</CardTitle>
+                    <CardTitle className="text-xl text-foreground font-headline">
+                        {result ? 'Ihre Analyse-Ergebnisse' : 'Vielen Dank!'}
+                    </CardTitle>
                 </CardHeader>
                 <CardContent className="space-y-6">
-                    <div>
-                        <h3 className="text-lg font-semibold mb-2 text-foreground">Zusammenfassung</h3>
-                        <p className="text-muted-foreground whitespace-pre-wrap">{result.summary}</p>
-                    </div>
-                    <div>
-                        <h3 className="text-lg font-semibold mb-2 text-foreground">Empfehlungen</h3>
-                        <p className="text-muted-foreground whitespace-pre-wrap">{result.recommendations}</p>
-                    </div>
-                    <Button onClick={() => setResult(null)} variant="outline" className="w-full">Neue Analyse anfordern</Button>
+                    {result ? (
+                        <>
+                            <div>
+                                <h3 className="text-lg font-semibold mb-2 text-foreground">Zusammenfassung</h3>
+                                <p className="text-muted-foreground whitespace-pre-wrap">{result.summary}</p>
+                            </div>
+                            <div>
+                                <h3 className="text-lg font-semibold mb-2 text-foreground">Empfehlungen</h3>
+                                <p className="text-muted-foreground whitespace-pre-wrap">{result.recommendations}</p>
+                            </div>
+                        </>
+                    ) : (
+                        <p className="text-muted-foreground">
+                            Ihre Anfrage wurde erfolgreich übermittelt. Wir haben mit der Analyse begonnen und werden Ihnen die Ergebnisse in Kürze per E-Mail zusenden.
+                        </p>
+                    )}
+                    <Button onClick={() => { setResult(null); setIsSubmitted(false); }} variant="outline" className="w-full">Neue Analyse anfordern</Button>
                 </CardContent>
             </Card>
         )}

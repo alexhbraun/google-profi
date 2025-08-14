@@ -17,31 +17,36 @@ export async function handleAnalysisRequest(values: z.infer<typeof formSchema>) 
   try {
     const validatedData = formSchema.parse(values);
     
-    // Store signup in Firestore
+    // Attempt to store signup in Firestore first.
+    await addDoc(collection(db, "signups"), {
+      ...validatedData,
+      createdAt: serverTimestamp(),
+    });
+
+    // Then, attempt to get the AI analysis.
     try {
-      await addDoc(collection(db, "signups"), {
-        ...validatedData,
-        createdAt: serverTimestamp(),
-      });
-    } catch (dbError) {
-      console.error("Failed to write to Firestore:", dbError);
-      // We can still proceed with the analysis even if DB write fails
+      const profileDescription = `
+        Führe eine Analyse des Google-Unternehmensprofils für das folgende Unternehmen durch:
+        - Firmenname: ${validatedData.companyName}
+        - Webseite: ${validatedData.website || 'Nicht angegeben'}
+        - Ansprechpartner: ${validatedData.name}
+        - Kontakt-E-Mail: ${validatedData.email}
+        
+        Der Fokus der Analyse sollte darauf liegen, wie das Unternehmen sein lokales Suchranking verbessern kann.
+        Erstelle eine prägnante Zusammenfassung und eine Liste mit umsetzbaren Empfehlungen.
+      `;
+      
+      const result = await analyzeProfile({ profileDescription });
+      
+      return { success: true, data: result };
+
+    } catch (aiError) {
+      console.error("AI analysis failed, but data was saved to Firestore:", aiError);
+      // AI analysis failed, but the primary action (saving data) succeeded.
+      // Return success but with no data, so the UI can handle it gracefully.
+      return { success: true, data: null };
     }
 
-    const profileDescription = `
-      Führe eine Analyse des Google-Unternehmensprofils für das folgende Unternehmen durch:
-      - Firmenname: ${validatedData.companyName}
-      - Webseite: ${validatedData.website || 'Nicht angegeben'}
-      - Ansprechpartner: ${validatedData.name}
-      - Kontakt-E-Mail: ${validatedData.email}
-      
-      Der Fokus der Analyse sollte darauf liegen, wie das Unternehmen sein lokales Suchranking verbessern kann.
-      Erstelle eine prägnante Zusammenfassung und eine Liste mit umsetzbaren Empfehlungen.
-    `;
-    
-    const result = await analyzeProfile({ profileDescription });
-    
-    return { success: true, data: result };
   } catch (error) {
     if (error instanceof z.ZodError) {
       return { success: false, error: 'Ungültige Eingabedaten.' };
