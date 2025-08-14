@@ -25,8 +25,8 @@ const caseStudies = [
     title: "Zahnarztpraxis Bauer, Göttingen",
     metric: "Platz 3 → Platz 1",
     icon: ArrowUpRight,
-    imageSrc: "https://placehold.co/600x400.png",
-    aiHint: "dental clinic"
+    imageSrc: "https://ik.imagekit.io/rgqefde41/Frisor.webp",
+    aiHint: "hair salon"
   },
 ];
 
