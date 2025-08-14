@@ -6,7 +6,7 @@ export default function Header() {
     <header className="sticky top-0 z-50 w-full border-b border-white/20 bg-background/30 backdrop-blur-lg">
       <div className="container flex h-20 items-center justify-between">
         <Logo />
-        <a href="#formular">
+        <a href="#formular" className="hidden md:block">
           <Button>
             Kostenlose Analyse anfordern
           </Button>
