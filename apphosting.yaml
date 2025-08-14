@@ -4,6 +4,7 @@
 # The ID of the App Hosting backend to which this file will be deployed.
 # This field is optional, but recommended.
 backendId: pro-booster-app
+projectId: pro-booster-app
 
 runConfig:
   # Increase this value if you'd like to automatically spin up
