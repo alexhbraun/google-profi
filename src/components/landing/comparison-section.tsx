@@ -32,7 +32,7 @@ export default function ComparisonSection() {
           </p>
         </div>
 
-        <Card className="rounded-xl">
+        <Card className="rounded-xl border shadow-lg">
             <Table>
                 <TableHeader>
                     <TableRow>
