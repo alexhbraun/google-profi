@@ -18,7 +18,7 @@ const caseStudies = [
     title: "Kfz-Werkstatt Schneider, Köln",
     metric: "+212 % mehr Profilaufrufe",
     icon: Search,
-    imageSrc: "https://placehold.co/600x400.png",
+    imageSrc: "https://ik.imagekit.io/rgqefde41/KfZ.webp?updatedAt=1755181735405",
     aiHint: "car workshop"
   },
   {
