@@ -27,7 +27,7 @@ const testimonials = [
   {
     name: "Sabine Keller",
     company: "Restaurant 'Zum Anker'",
-    quote: "Endlich sind wir in der lokalen Suche sichtbar! Die Reservierungen haben sich verdreifacht. Vielen Dank an das Team.",
+    quote: "Endlich sind wir in der lokalen Suche sichtbar! Die Reservierungen haben sich verdreifacht. Vielen Dank an Alex und das Team.",
     avatar: "SK",
     rating: 5,
     image: "https://placehold.co/100x100.png",
