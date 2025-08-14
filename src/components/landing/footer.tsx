@@ -26,8 +26,8 @@ export default function Footer() {
           <div className="space-y-4">
             <h4 className="font-semibold text-lg text-foreground">Rechtliches</h4>
             <ul className="space-y-2">
-              <li><a href="#" className="text-muted-foreground hover:text-primary transition-colors">Impressum</a></li>
-              <li><a href="#" className="text-muted-foreground hover:text-primary transition-colors">Datenschutz</a></li>
+              <li><a href="/impressum" className="text-muted-foreground hover:text-primary transition-colors">Impressum</a></li>
+              <li><a href="/datenschutz" className="text-muted-foreground hover:text-primary transition-colors">Datenschutz</a></li>
               <li><button onClick={openBanner} className="text-muted-foreground hover:text-primary transition-colors">Cookie-Einstellungen ändern</button></li>
             </ul>
           </div>
