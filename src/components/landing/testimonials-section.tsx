@@ -16,10 +16,10 @@ const testimonials = [
     aiHint: "woman portrait"
   },
   {
-    name: "Max Weber",
-    company: "Zahnarzt München",
+    name: "Thomas Schmidt",
+    company: "Zahnarztpraxis",
     quote: "Unser Umsatz ist nach der Optimierung deutlich gestiegen. Professionell, schnell und sehr effektiv. Absolute Empfehlung!",
-    avatar: "MW",
+    avatar: "TS",
     rating: 5,
     image: "https://placehold.co/100x100.png",
     aiHint: "man portrait"
