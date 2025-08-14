@@ -15,7 +15,7 @@ const caseStudies = [
     aiHint: "electrician tools"
   },
   {
-    title: "Kfz-Werkstatt Schneider, Köln",
+    title: "Kfz-Werkstatt Ring, Korbach",
     metric: "+212 % mehr Profilaufrufe",
     icon: Search,
     imageSrc: "https://ik.imagekit.io/rgqefde41/KfZ.webp?updatedAt=1755181735405",
