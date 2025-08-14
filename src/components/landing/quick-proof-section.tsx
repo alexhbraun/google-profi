@@ -18,7 +18,7 @@ const caseStudies = [
     title: "Kfz-Werkstatt Ring, Korbach",
     metric: "+212 % mehr Profilaufrufe",
     icon: Search,
-    imageSrc: "https://ik.imagekit.io/rgqefde41/KfZ.webp?updatedAt=1755181735405",
+    imageSrc: "https://ik.imagekit.io/rgqefde41/KfZ%20(1).webp?updatedAt=1755189898243",
     aiHint: "car workshop"
   },
   {
