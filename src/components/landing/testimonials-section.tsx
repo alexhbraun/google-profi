@@ -17,7 +17,7 @@ const testimonials = [
   },
   {
     name: "Reinhard Schmidt",
-    company: "Zahnarztpraxis",
+    company: "Frisörsalon",
     quote: "Die Anzahl unserer Patienten ist nach der Optimierung gestiegen. Alex ist professionell, schnell und sehr effektiv. Absolute Empfehlung!",
     avatar: "RS",
     rating: 5,

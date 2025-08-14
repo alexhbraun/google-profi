@@ -22,7 +22,7 @@ const caseStudies = [
     aiHint: "car workshop"
   },
   {
-    title: "Zahnarztpraxis Bauer, Göttingen",
+    title: "Frisörsalon Bauer, Göttingen",
     metric: "Platz 3 → Platz 1",
     icon: ArrowUpRight,
     imageSrc: "https://ik.imagekit.io/rgqefde41/Frisor.webp",
